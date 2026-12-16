@@ -1,0 +1,2 @@
+sudo perf trace -T -p 42591 -o perf_trace_test.log
+^^ migrate to this because it has negligible (NEED TO TEST) effects on the process
