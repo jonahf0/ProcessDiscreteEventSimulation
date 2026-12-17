@@ -1,0 +1,130 @@
+59236<bash> 17:22:41 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000025>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 getpid()           = 59236<bash> <0.000009>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000009>
+59236<bash> 17:22:41 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000015>
+59236<bash> 17:22:41 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c4d30, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59236<bash> 17:22:41 execve("/home/jonah//Code/Scripts/color_banner.sh", ["/home/jonah//Code/Scripts/color_"...], 0x55b32cbf0130 /* 27 vars */) = -1 ENOEXEC (Exec format error) <0.000049>
+59236<bash> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah//Code/Scripts/color_banner.sh", O_RDONLY) = 3</home/jonah/Code/Scripts/color_banner.sh> <0.000012>
+59236<bash> 17:22:41 read(3</home/jonah/Code/Scripts/color_banner.sh>, "f=3 b=4\nfor j in f b; do\n  for i"..., 128) = 128 <0.000012>
+59236<bash> 17:22:41 close(3</home/jonah/Code/Scripts/color_banner.sh>) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000010>
+59236<bash> 17:22:41 gettimeofday({tv_sec=1797459761, tv_usec=603249}, NULL) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/home/jonah/", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, ".", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/home", {st_mode=S_IFDIR|0755, st_size=45, ...}, 0) = 0 <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/home/jonah", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000012>
+59236<bash> 17:22:41 getpid()           = 59236<bash> <0.000012>
+59236<bash> 17:22:41 getppid()          = 59218<bash> <0.000011>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, ".", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/sbin/bash", 0x7ffcd7d19d60, 0) = -1 ENOENT (No such file or directory) <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/bin/bash", 0x7ffcd7d19d60, 0) = -1 ENOENT (No such file or directory) <0.000012>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/bash", {st_mode=S_IFREG|0755, st_size=1195144, ...}, 0) = 0 <0.000012>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/bash", {st_mode=S_IFREG|0755, st_size=1195144, ...}, 0) = 0 <0.000012>
+59236<bash> 17:22:41 geteuid()          = 1000 <0.000023>
+59236<bash> 17:22:41 getegid()          = 1000 <0.000011>
+59236<bash> 17:22:41 getuid()           = 1000 <0.000011>
+59236<bash> 17:22:41 getgid()           = 1000 <0.000011>
+59236<bash> 17:22:41 access("/usr/bin/bash", X_OK) = 0 <0.000012>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/bash", {st_mode=S_IFREG|0755, st_size=1195144, ...}, 0) = 0 <0.000010>
+59236<bash> 17:22:41 geteuid()          = 1000 <0.000010>
+59236<bash> 17:22:41 getegid()          = 1000 <0.000010>
+59236<bash> 17:22:41 getuid()           = 1000 <0.000010>
+59236<bash> 17:22:41 getgid()           = 1000 <0.000009>
+59236<bash> 17:22:41 access("/usr/bin/bash", R_OK) = 0 <0.000011>
+59236<bash> 17:22:41 gettimeofday({tv_sec=1797459761, tv_usec=604487}, NULL) = 0 <0.000011>
+59236<bash> 17:22:41 getpid()           = 59236<bash> <0.000010>
+59236<bash> 17:22:41 getppid()          = 59218<bash> <0.000010>
+59236<bash> 17:22:41 gettimeofday({tv_sec=1797459761, tv_usec=604598}, NULL) = 0 <0.000010>
+59236<bash> 17:22:41 getpid()           = 59236<bash> <0.000010>
+59236<bash> 17:22:41 getppid()          = 59218<bash> <0.000010>
+59236<bash> 17:22:41 getpgrp()          = 59218 <0.000010>
+59236<bash> 17:22:41 ioctl(2</dev/pts/4<char 136:4>>, TIOCGPGRP, [59218]) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah//Code/Scripts/color_banner.sh", O_RDONLY) = 3</home/jonah/Code/Scripts/color_banner.sh> <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/home/jonah//Code/Scripts/color_banner.sh", {st_mode=S_IFREG|0755, st_size=696, ...}, 0) = 0 <0.000009>
+59236<bash> 17:22:41 ioctl(3</home/jonah/Code/Scripts/color_banner.sh>, TCGETS2, 0x7ffcd7d1a0b0) = -1 ENOTTY (Inappropriate ioctl for device) <0.000010>
+59236<bash> 17:22:41 lseek(3</home/jonah/Code/Scripts/color_banner.sh>, 0, SEEK_CUR) = 0 <0.000011>
+59236<bash> 17:22:41 read(3</home/jonah/Code/Scripts/color_banner.sh>, "f=3 b=4\nfor j in f b; do\n  for i"..., 80) = 80 <0.000012>
+59236<bash> 17:22:41 lseek(3</home/jonah/Code/Scripts/color_banner.sh>, 0, SEEK_SET) = 0 <0.000010>
+59236<bash> 17:22:41 prlimit64(0, RLIMIT_NOFILE, NULL, {rlim_cur=1024, rlim_max=512*1024}) = 0 <0.000011>
+59236<bash> 17:22:41 fcntl(255</dev/pts/4<char 136:4>>, F_GETFD) = 0x1 (flags FD_CLOEXEC) <0.000011>
+59236<bash> 17:22:41 fcntl(254, F_GETFD) = -1 EBADF (Bad file descriptor) <0.000011>
+59236<bash> 17:22:41 dup2(3</home/jonah/Code/Scripts/color_banner.sh>, 254) = 254</home/jonah/Code/Scripts/color_banner.sh> <0.000011>
+59236<bash> 17:22:41 close(3</home/jonah/Code/Scripts/color_banner.sh>) = 0 <0.000010>
+59236<bash> 17:22:41 fcntl(254</home/jonah/Code/Scripts/color_banner.sh>, F_SETFD, FD_CLOEXEC) = 0 <0.000011>
+59236<bash> 17:22:41 fcntl(254</home/jonah/Code/Scripts/color_banner.sh>, F_GETFL) = 0x8000 (flags O_RDONLY|O_LARGEFILE) <0.000010>
+59236<bash> 17:22:41 fstat(254</home/jonah/Code/Scripts/color_banner.sh>, {st_mode=S_IFREG|0755, st_size=696, ...}) = 0 <0.000011>
+59236<bash> 17:22:41 lseek(254</home/jonah/Code/Scripts/color_banner.sh>, 0, SEEK_CUR) = 0 <0.000010>
+59236<bash> 17:22:41 read(254</home/jonah/Code/Scripts/color_banner.sh>, "f=3 b=4\nfor j in f b; do\n  for i"..., 696) = 696 <0.000011>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, ".", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000014>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/sbin/cat", 0x7ffcd7d19c40, 0) = -1 ENOENT (No such file or directory) <0.000013>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/bin/cat", 0x7ffcd7d19c40, 0) = -1 ENOENT (No such file or directory) <0.000012>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/cat", {st_mode=S_IFREG|0755, st_size=51576, ...}, 0) = 0 <0.000011>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/cat", {st_mode=S_IFREG|0755, st_size=51576, ...}, 0) = 0 <0.000012>
+59236<bash> 17:22:41 geteuid()          = 1000 <0.000010>
+59236<bash> 17:22:41 getegid()          = 1000 <0.000009>
+59236<bash> 17:22:41 getuid()           = 1000 <0.000010>
+59236<bash> 17:22:41 getgid()           = 1000 <0.000011>
+59236<bash> 17:22:41 access("/usr/bin/cat", X_OK) = 0 <0.000011>
+59236<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/cat", {st_mode=S_IFREG|0755, st_size=51576, ...}, 0) = 0 <0.000012>
+59236<bash> 17:22:41 geteuid()          = 1000 <0.000011>
+59236<bash> 17:22:41 getegid()          = 1000 <0.000010>
+59236<bash> 17:22:41 getuid()           = 1000 <0.000010>
+59236<bash> 17:22:41 getgid()           = 1000 <0.000009>
+59236<bash> 17:22:41 access("/usr/bin/cat", R_OK) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000010>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [INT TERM CHLD], 8) = 0 <0.000010>
+59236<bash> 17:22:41 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7fbbda48ce50) = 59237<bash> <0.000142>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000008>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000008>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000029>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000008>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000011>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e093350, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59236<bash> 17:22:41 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 59237 <0.002976>
+59236<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e093350, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59236<bash> 17:22:41 ioctl(2</dev/pts/4<char 136:4>>, TIOCGWINSZ, {ws_row=39, ws_col=80, ws_xpixel=960, ws_ypixel=975}) = 0 <0.000012>
+59236<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000012>
+59236<bash> 17:22:41 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59237, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+59236<bash> 17:22:41 wait4(-1, 0x7ffcd7d19154, WNOHANG, NULL) = -1 ECHILD (No child processes) <0.000016>
+59236<bash> 17:22:41 rt_sigreturn({mask=[]}) = 0 <0.000013>
+59236<bash> 17:22:41 read(254</home/jonah/Code/Scripts/color_banner.sh>, "", 696) = 0 <0.000020>
+59236<bash> 17:22:41 exit_group(0)      = ?
+59236<bash> 17:22:41 +++ exited with 0 +++

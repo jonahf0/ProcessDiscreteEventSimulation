@@ -1,0 +1,118 @@
+59215<sshd-session> 17:22:41 set_robust_list(0x7f3cd9267ae0, 24) = 0 <0.000033>
+59215<sshd-session> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000035>
+59215<sshd-session> 17:22:41 dup2(12<pipe:[258121]>, 0</dev/null<char 1:3>>) = 0<pipe:[258121]> <0.000062>
+59215<sshd-session> 17:22:41 pipe2([14<pipe:[258122]>, 15<pipe:[258122]>], 0) = 0 <0.000020>
+59215<sshd-session> 17:22:41 close(15<pipe:[258122]>) = 0 <0.000017>
+59215<sshd-session> 17:22:41 dup2(14<pipe:[258122]>, 1</dev/null<char 1:3>>) = 1<pipe:[258122]> <0.000015>
+59215<sshd-session> 17:22:41 close(14<pipe:[258122]>) = 0 <0.000015>
+59215<sshd-session> 17:22:41 dup2(1<pipe:[258122]>, 2</dev/null<char 1:3>>) = 2<pipe:[258122]> <0.000031>
+59215<sshd-session> 17:22:41 close_range(3, 4294967295, CLOSE_RANGE_UNSHARE) = 0 <0.000030>
+59215<sshd-session> 17:22:41 setuid(0)  = 0 <0.000016>
+59215<sshd-session> 17:22:41 execve("/usr/bin/unix_chkpwd", ["/usr/bin/unix_chkpwd", "jonah", "nonull"], 0x7f3cd8d7d010 /* 0 vars */) = 0 <0.000498>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000020>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000019>
+59215<unix_chkpwd> 17:22:41 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=195679, ...}) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 195679, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f998295d000 <0.000020>
+59215<unix_chkpwd> 17:22:41 close(3</etc/ld.so.cache>) = 0 <0.000016>
+59215<unix_chkpwd> 17:22:41 brk(NULL)   = 0x55ceebf20000 <0.000017>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f998295b000 <0.000018>
+59215<unix_chkpwd> 17:22:41 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000017>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/usr/lib/libcrypt.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcrypt.so.2.0.0> <0.000020>
+59215<unix_chkpwd> 17:22:41 read(3</usr/lib/libcrypt.so.2.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000017>
+59215<unix_chkpwd> 17:22:41 fstat(3</usr/lib/libcrypt.so.2.0.0>, {st_mode=S_IFREG|0755, st_size=174104, ...}) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 205056, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0) = 0x7f9982928000 <0.000018>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982929000, 81920, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x1000) = 0x7f9982929000 <0.000023>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f998293d000, 81920, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x15000) = 0x7f998293d000 <0.000021>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982951000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x29000) = 0x7f9982951000 <0.000019>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982953000, 28928, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f9982953000 <0.000018>
+59215<unix_chkpwd> 17:22:41 close(3</usr/lib/libcrypt.so.2.0.0>) = 0 <0.000024>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/usr/lib/libaudit.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libaudit.so.1.0.0> <0.000019>
+59215<unix_chkpwd> 17:22:41 read(3</usr/lib/libaudit.so.1.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000016>
+59215<unix_chkpwd> 17:22:41 fstat(3</usr/lib/libaudit.so.1.0.0>, {st_mode=S_IFREG|0755, st_size=157648, ...}) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 209536, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libaudit.so.1.0.0>, 0) = 0x7f99828f4000 <0.000018>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f99828f7000, 49152, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaudit.so.1.0.0>, 0x3000) = 0x7f99828f7000 <0.000022>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982903000, 94208, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaudit.so.1.0.0>, 0xf000) = 0x7f9982903000 <0.000020>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f998291a000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaudit.so.1.0.0>, 0x25000) = 0x7f998291a000 <0.000020>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f998291c000, 45696, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f998291c000 <0.000016>
+59215<unix_chkpwd> 17:22:41 close(3</usr/lib/libaudit.so.1.0.0>) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000023>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libc.so.6> <0.000017>
+59215<unix_chkpwd> 17:22:41 read(3</usr/lib/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\300y\2\0\0\0\0\0"..., 1024) = 1024 <0.000015>
+59215<unix_chkpwd> 17:22:41 fstat(3</usr/lib/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2215072, ...}) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 2239312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0) = 0x7f9982600000 <0.000021>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982624000, 1552384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x24000) = 0x7f9982624000 <0.000025>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f998279f000, 483328, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x19f000) = 0x7f998279f000 <0.000020>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f9982815000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x214000) = 0x7f9982815000 <0.000021>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f998281b000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f998281b000 <0.000018>
+59215<unix_chkpwd> 17:22:41 close(3</usr/lib/libc.so.6>) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000016>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/usr/lib/libcap-ng.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcap-ng.so.0.0.0> <0.000020>
+59215<unix_chkpwd> 17:22:41 read(3</usr/lib/libcap-ng.so.0.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000015>
+59215<unix_chkpwd> 17:22:41 fstat(3</usr/lib/libcap-ng.so.0.0.0>, {st_mode=S_IFREG|0755, st_size=34896, ...}) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 32800, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcap-ng.so.0.0.0>, 0) = 0x7f99828eb000 <0.000017>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f99828ed000, 16384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap-ng.so.0.0.0>, 0x2000) = 0x7f99828ed000 <0.000021>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f99828f1000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap-ng.so.0.0.0>, 0x6000) = 0x7f99828f1000 <0.000020>
+59215<unix_chkpwd> 17:22:41 mmap(0x7f99828f2000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap-ng.so.0.0.0>, 0x7000) = 0x7f99828f2000 <0.000037>
+59215<unix_chkpwd> 17:22:41 close(3</usr/lib/libcap-ng.so.0.0.0>) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f99828e9000 <0.000017>
+59215<unix_chkpwd> 17:22:41 arch_prctl(ARCH_SET_FS, 0x7f99828e9dc0) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 set_tid_address(0x7f99828ea3e8) = 59215<unix_chkpwd> <0.000014>
+59215<unix_chkpwd> 17:22:41 set_robust_list(0x7f99828ea0a0, 24) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 getrandom("\x06\xec\xf4\xb5\xa8\x84\x9a\x97\x8a\x59\xa2\x55\xbe\x31\x24\x8a", 16, GRND_NONBLOCK) = 16 <0.000015>
+59215<unix_chkpwd> 17:22:41 mprotect(0x7f9982815000, 16384, PROT_READ) = 0 <0.000020>
+59215<unix_chkpwd> 17:22:41 mprotect(0x7f99828f2000, 4096, PROT_READ) = 0 <0.000017>
+59215<unix_chkpwd> 17:22:41 mprotect(0x7f998291a000, 4096, PROT_READ) = 0 <0.000018>
+59215<unix_chkpwd> 17:22:41 mprotect(0x7f9982951000, 4096, PROT_READ) = 0 <0.000018>
+59215<unix_chkpwd> 17:22:41 mprotect(0x55ced293a000, 4096, PROT_READ) = 0 <0.000018>
+59215<unix_chkpwd> 17:22:41 mprotect(0x7f99829d2000, 8192, PROT_READ) = 0 <0.000022>
+59215<unix_chkpwd> 17:22:41 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000018>
+59215<unix_chkpwd> 17:22:41 getrandom("\x37\xb0\xb7\x1e\xa6\x1d\x80\xcb", 8, GRND_NONBLOCK) = 8 <0.000022>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/proc/sys/kernel/cap_last_cap", O_RDONLY) = 3</proc/sys/kernel/cap_last_cap> <0.000020>
+59215<unix_chkpwd> 17:22:41 fstatfs(3</proc/sys/kernel/cap_last_cap>, {f_type=PROC_SUPER_MAGIC, f_bsize=4096, f_blocks=0, f_bfree=0, f_bavail=0, f_files=0, f_ffree=0, f_fsid={val=[0x1a, 0]}, f_namelen=255, f_frsize=4096, f_flags=ST_VALID|ST_NOSUID|ST_NODEV|ST_NOEXEC|ST_RELATIME}) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 read(3</proc/sys/kernel/cap_last_cap>, "40\n", 7) = 3 <0.000017>
+59215<unix_chkpwd> 17:22:41 close(3</proc/sys/kernel/cap_last_cap>) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 prctl(PR_CAPBSET_READ, CAP_CHOWN) = 1 <0.000014>
+59215<unix_chkpwd> 17:22:41 prctl(PR_CAP_AMBIENT, PR_CAP_AMBIENT_IS_SET, CAP_CHOWN, 0, 0) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 getuid()    = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGILL, {sa_handler=0x55ced2938180, sa_mask=[], sa_flags=SA_RESTORER|SA_RESETHAND, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGTRAP, {sa_handler=0x55ced2938180, sa_mask=[], sa_flags=SA_RESTORER|SA_RESETHAND, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=0x55ced2938180, sa_mask=[], sa_flags=SA_RESTORER|SA_RESETHAND, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=0x55ced2938180, sa_mask=[], sa_flags=SA_RESTORER|SA_RESETHAND, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f998263e6f0}, NULL, 8) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 ioctl(0<pipe:[258121]>, TCGETS2, 0x7ffcd7ab20b0) = -1 ENOTTY (Inappropriate ioctl for device) <0.000016>
+59215<unix_chkpwd> 17:22:41 read(0<pipe:[258121]>, "abby_is_dog\0", 513) = 12 <0.000015>
+59215<unix_chkpwd> 17:22:41 brk(NULL)   = 0x55ceebf20000 <0.000014>
+59215<unix_chkpwd> 17:22:41 brk(0x55ceebf41000) = 0x55ceebf41000 <0.000022>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=359, ...}, 0) = 0 <0.000016>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/", {st_mode=S_IFDIR|0555, st_size=211, ...}, 0) = 0 <0.000016>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3</etc/nsswitch.conf> <0.000018>
+59215<unix_chkpwd> 17:22:41 fstat(3</etc/nsswitch.conf>, {st_mode=S_IFREG|0644, st_size=359, ...}) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 read(3</etc/nsswitch.conf>, "# Name Service Switch configurat"..., 4096) = 359 <0.000015>
+59215<unix_chkpwd> 17:22:41 read(3</etc/nsswitch.conf>, "", 4096) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 fstat(3</etc/nsswitch.conf>, {st_mode=S_IFREG|0644, st_size=359, ...}) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 close(3</etc/nsswitch.conf>) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 3</etc/passwd> <0.000017>
+59215<unix_chkpwd> 17:22:41 fstat(3</etc/passwd>, {st_mode=S_IFREG|0644, st_size=2922, ...}) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 lseek(3</etc/passwd>, 0, SEEK_SET) = 0 <0.000014>
+59215<unix_chkpwd> 17:22:41 read(3</etc/passwd>, "root:x:0:0::/root:/usr/bin/bash\n"..., 4096) = 2922 <0.000014>
+59215<unix_chkpwd> 17:22:41 lseek(3</etc/passwd>, 884, SEEK_SET) = 884 <0.000013>
+59215<unix_chkpwd> 17:22:41 close(3</etc/passwd>) = 0 <0.000019>
+59215<unix_chkpwd> 17:22:41 newfstatat(AT_FDCWD</>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=359, ...}, 0) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 openat(AT_FDCWD</>, "/etc/shadow", O_RDONLY|O_CLOEXEC) = 3</etc/shadow> <0.000015>
+59215<unix_chkpwd> 17:22:41 fstat(3</etc/shadow>, {st_mode=S_IFREG|0600, st_size=1426, ...}) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 lseek(3</etc/shadow>, 0, SEEK_SET) = 0 <0.000015>
+59215<unix_chkpwd> 17:22:41 read(3</etc/shadow>, "root:$y$j9T$D18v/hC4VkC5BdRniqav"..., 4096) = 1426 <0.000014>
+59215<unix_chkpwd> 17:22:41 lseek(3</etc/shadow>, 563, SEEK_SET) = 563 <0.000012>
+59215<unix_chkpwd> 17:22:41 close(3</etc/shadow>) = 0 <0.000013>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 16801856, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f99815f9000 <0.000017>
+59215<unix_chkpwd> 17:22:41 munmap(0x7f99815f9000, 16801856) = 0 <0.000106>
+59215<unix_chkpwd> 17:22:41 mmap(NULL, 16801856, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f99815f9000 <0.000020>
+59215<unix_chkpwd> 17:22:41 munmap(0x7f99815f9000, 16801856) = 0 <0.000104>
+59215<unix_chkpwd> 17:22:41 exit_group(0) = ?
+59215<unix_chkpwd> 17:22:41 +++ exited with 0 +++

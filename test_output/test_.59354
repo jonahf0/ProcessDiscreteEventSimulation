@@ -1,0 +1,20 @@
+59354<bash> 17:22:43 set_robust_list(0x7fc6f0239e60, 24) = 0 <0.000039>
+59354<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000040>
+59354<bash> 17:22:43 getpid()           = 59354<bash> <0.000033>
+59354<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000037>
+59354<bash> 17:22:43 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000014>
+59354<bash> 17:22:43 rt_sigaction(SIGTTIN, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000023>
+59354<bash> 17:22:43 rt_sigaction(SIGTTOU, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000023>
+59354<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000018>
+59354<bash> 17:22:43 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000028>
+59354<bash> 17:22:43 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000024>
+59354<bash> 17:22:43 rt_sigaction(SIGCHLD, {sa_handler=0x55d1fae68d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000022>
+59354<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=0x55d1fae945d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fc6f003e6f0}, 8) = 0 <0.000022>
+59354<bash> 17:22:43 dup2(4<pipe:[254339]>, 1<pipe:[254338]>) = 1<pipe:[254339]> <0.000031>
+59354<bash> 17:22:43 close(4<pipe:[254339]>) = 0 <0.000036>
+59354<bash> 17:22:43 close(3<pipe:[254339]>) = 0 <0.000023>
+59354<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000040>
+59354<bash> 17:22:43 fstat(1<pipe:[254339]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0 <0.000020>
+59354<bash> 17:22:43 write(1<pipe:[254339]>, "/home/jonah\n", 12) = 12 <0.000017>
+59354<bash> 17:22:43 exit_group(0)      = ?
+59354<bash> 17:22:43 +++ exited with 0 +++

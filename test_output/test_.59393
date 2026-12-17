@@ -1,0 +1,21 @@
+59393<starship> 17:22:44 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000069>
+59393<starship> 17:22:44 set_robust_list(0x7f832eff79a0, 24) = 0 <0.000037>
+59393<starship> 17:22:44 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000030>
+59393<starship> 17:22:44 gettid()       = 59393<starship> <0.000043>
+59393<starship> 17:22:44 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f82fc000000 <0.000030>
+59393<starship> 17:22:44 munmap(0x7f8300000000, 67108864) = 0 <0.000033>
+59393<starship> 17:22:44 mprotect(0x7f82fc000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000048>
+59393<starship> 17:22:44 sched_getaffinity(59393<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000040>
+59393<starship> 17:22:44 gettid()       = 59393<starship> <0.000021>
+59393<starship> 17:22:44 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000015>
+59393<starship> 17:22:44 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f8334093000 <0.000021>
+59393<starship> 17:22:44 mprotect(0x7f8334093000, 4096, PROT_NONE) = 0 <0.000048>
+59393<starship> 17:22:44 sigaltstack({ss_sp=0x7f8334094000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000011>
+59393<starship> 17:22:44 waitid(P_PID, 59389<bash>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59389<bash>, si_uid=1000, si_status=1, si_utime=140201405934112 /* 1402014059341.12 s */, si_stime=140201498935030 /* 1402014989350.30 s */}, WEXITED|WSTOPPED|WNOWAIT, NULL) = 0 <0.022150>
+59393<starship> 17:22:44 futex(0x55b8a1cea758, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000025>
+59393<starship> 17:22:44 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=8192}, NULL) = 0 <0.000026>
+59393<starship> 17:22:44 munmap(0x7f8334093000, 12288) = 0 <0.000011>
+59393<starship> 17:22:44 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0 <0.000012>
+59393<starship> 17:22:44 madvise(0x7f832edf7000, 2076672, MADV_DONTNEED) = 0 <0.000023>
+59393<starship> 17:22:44 exit(0)        = ?
+59393<starship> 17:22:44 +++ exited with 0 +++

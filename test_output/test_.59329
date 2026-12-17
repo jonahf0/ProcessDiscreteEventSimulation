@@ -1,0 +1,38 @@
+59329<starship> 17:22:43 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000082>
+59329<starship> 17:22:43 set_robust_list(0x7f7afaac29a0, 24) = 0 <0.000055>
+59329<starship> 17:22:43 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000036>
+59329<starship> 17:22:43 gettid()       = 59329<starship> <0.000038>
+59329<starship> 17:22:43 mmap(0x7f7ae0000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f7ae0000000 <0.000036>
+59329<starship> 17:22:43 mprotect(0x7f7ae0000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000039>
+59329<starship> 17:22:43 sched_getaffinity(59329<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000036>
+59329<starship> 17:22:43 gettid()       = 59329<starship> <0.000075>
+59329<starship> 17:22:43 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000048>
+59329<starship> 17:22:43 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f7afbac0000 <0.000040>
+59329<starship> 17:22:43 mprotect(0x7f7afbac0000, 4096, PROT_NONE) = 0 <0.000034>
+59329<starship> 17:22:43 sigaltstack({ss_sp=0x7f7afbac1000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000048>
+59329<starship> 17:22:43 futex(0x56401c345e50, FUTEX_WAKE_PRIVATE, 2147483647) = 1 <0.000040>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000035>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000040>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000028>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000031>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000028>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000035>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000035>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000037>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000029>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000034>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000016>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000020>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000024>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000033>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000035>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000059>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000046>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000053>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000033>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000044>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000033>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000040>
+59329<starship> 17:22:43 sched_yield()  = 0 <0.000040>
+59329<starship> 17:22:43 sched_yield()  = ?
+59329<starship> 17:22:43 +++ exited with 0 +++

@@ -1,0 +1,871 @@
+59231<bash> 17:22:41 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000016>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000012>
+59231<bash> 17:22:41 getpid()           = 59231<bash> <0.000013>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000016>
+59231<bash> 17:22:41 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000015>
+59231<bash> 17:22:41 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59231<bash> 17:22:41 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000031>
+59231<bash> 17:22:41 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000012>
+59231<bash> 17:22:41 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000040>
+59231<bash> 17:22:41 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000021>
+59231<bash> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000020>
+59231<bash> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000029>
+59231<bash> 17:22:41 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000034>
+59231<bash> 17:22:41 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000032>
+59231<bash> 17:22:41 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000028>
+59231<bash> 17:22:41 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000029>
+59231<bash> 17:22:41 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000029>
+59231<bash> 17:22:41 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000026>
+59231<bash> 17:22:41 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000008>
+59231<bash> 17:22:41 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000008>
+59231<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000007>
+59231<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000008>
+59231<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000007>
+59231<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000008>
+59231<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000007>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000007>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000007>
+59231<bash> 17:22:41 close(3<pipe:[254323]>) = 0 <0.000009>
+59231<bash> 17:22:41 dup2(4<pipe:[254323]>, 1<pipe:[250616]>) = 1<pipe:[254323]> <0.000010>
+59231<bash> 17:22:41 close(4<pipe:[254323]>) = 0 <0.000013>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000009>
+59231<bash> 17:22:41 write(1<pipe:[254323]>, "/home/jonah//.local/share/flatpa"..., 34) = 34 <0.000007>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, ".", {st_mode=S_IFDIR|0710, st_size=4096, ...}, 0) = 0 <0.000009>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/sbin/flatpak", 0x7ffcd7d17e20, 0) = -1 ENOENT (No such file or directory) <0.000008>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/local/bin/flatpak", 0x7ffcd7d17e20, 0) = -1 ENOENT (No such file or directory) <0.000010>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/flatpak", {st_mode=S_IFREG|0755, st_size=1658704, ...}, 0) = 0 <0.000008>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/flatpak", {st_mode=S_IFREG|0755, st_size=1658704, ...}, 0) = 0 <0.000009>
+59231<bash> 17:22:41 geteuid()          = 1000 <0.000007>
+59231<bash> 17:22:41 getegid()          = 1000 <0.000011>
+59231<bash> 17:22:41 getuid()           = 1000 <0.000018>
+59231<bash> 17:22:41 getgid()           = 1000 <0.000012>
+59231<bash> 17:22:41 access("/usr/bin/flatpak", X_OK) = 0 <0.000014>
+59231<bash> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/bin/flatpak", {st_mode=S_IFREG|0755, st_size=1658704, ...}, 0) = 0 <0.000014>
+59231<bash> 17:22:41 geteuid()          = 1000 <0.000014>
+59231<bash> 17:22:41 getegid()          = 1000 <0.000013>
+59231<bash> 17:22:41 getuid()           = 1000 <0.000013>
+59231<bash> 17:22:41 getgid()           = 1000 <0.000016>
+59231<bash> 17:22:41 access("/usr/bin/flatpak", R_OK) = 0 <0.000013>
+59231<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59231<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59231<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000009>
+59231<bash> 17:22:41 execve("/usr/bin/flatpak", ["flatpak", "--installations"], 0x55b32cbc5d20 /* 23 vars */) = 0 <0.000176>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000009>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000010>
+59231<flatpak> 17:22:41 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=195679, ...}) = 0 <0.000009>
+59231<flatpak> 17:22:41 mmap(NULL, 195679, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f165f52c000 <0.000026>
+59231<flatpak> 17:22:41 close(3</etc/ld.so.cache>) = 0 <0.000014>
+59231<flatpak> 17:22:41 brk(NULL)       = 0x564628fed000 <0.000009>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165f52a000 <0.000015>
+59231<flatpak> 17:22:41 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000014>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000014>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libglib-2.0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libglib-2.0.so.0.9000.2> <0.000010>
+59231<flatpak> 17:22:41 read(3</usr/lib/libglib-2.0.so.0.9000.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000009>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libglib-2.0.so.0.9000.2>, {st_mode=S_IFREG|0755, st_size=1457576, ...}) = 0 <0.000009>
+59231<flatpak> 17:22:41 mmap(NULL, 1458824, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libglib-2.0.so.0.9000.2>, 0) = 0x7f165f3c5000 <0.000010>
+59231<flatpak> 17:22:41 mmap(0x7f165f3e3000, 716800, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libglib-2.0.so.0.9000.2>, 0x1e000) = 0x7f165f3e3000 <0.000032>
+59231<flatpak> 17:22:41 mmap(0x7f165f492000, 610304, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libglib-2.0.so.0.9000.2>, 0xcd000) = 0x7f165f492000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165f527000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libglib-2.0.so.0.9000.2>, 0x162000) = 0x7f165f527000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165f529000, 648, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165f529000 <0.000024>
+59231<flatpak> 17:22:41 close(3</usr/lib/libglib-2.0.so.0.9000.2>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000009>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgio-2.0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgio-2.0.so.0.9000.2> <0.000029>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgio-2.0.so.0.9000.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgio-2.0.so.0.9000.2>, {st_mode=S_IFREG|0755, st_size=1969504, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 1975624, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgio-2.0.so.0.9000.2>, 0) = 0x7f165f1e2000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165f214000, 1220608, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgio-2.0.so.0.9000.2>, 0x32000) = 0x7f165f214000 <0.000021>
+59231<flatpak> 17:22:41 mmap(0x7f165f33e000, 503808, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgio-2.0.so.0.9000.2>, 0x15c000) = 0x7f165f33e000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165f3b9000, 40960, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgio-2.0.so.0.9000.2>, 0x1d7000) = 0x7f165f3b9000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165f3c3000, 5448, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165f3c3000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgio-2.0.so.0.9000.2>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgobject-2.0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgobject-2.0.so.0.9000.2> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgobject-2.0.so.0.9000.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgobject-2.0.so.0.9000.2>, {st_mode=S_IFREG|0755, st_size=399456, ...}) = 0 <0.000013>
+59231<flatpak> 17:22:41 mmap(NULL, 404520, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgobject-2.0.so.0.9000.2>, 0) = 0x7f165f17f000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165f18b000, 233472, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgobject-2.0.so.0.9000.2>, 0xc000) = 0x7f165f18b000 <0.000019>
+59231<flatpak> 17:22:41 mmap(0x7f165f1c4000, 106496, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgobject-2.0.so.0.9000.2>, 0x45000) = 0x7f165f1c4000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165f1de000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgobject-2.0.so.0.9000.2>, 0x5e000) = 0x7f165f1de000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgobject-2.0.so.0.9000.2>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libappstream.so.5", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libappstream.so.1.2.3> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libappstream.so.1.2.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libappstream.so.1.2.3>, {st_mode=S_IFREG|0755, st_size=837216, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 840912, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libappstream.so.1.2.3>, 0) = 0x7f165f0b1000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165f0cd000, 421888, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libappstream.so.1.2.3>, 0x1c000) = 0x7f165f0cd000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165f134000, 237568, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libappstream.so.1.2.3>, 0x83000) = 0x7f165f134000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165f16e000, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libappstream.so.1.2.3>, 0xbc000) = 0x7f165f16e000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165f17e000, 1232, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165f17e000 <0.000011>
+59231<flatpak> 17:22:41 close(3</usr/lib/libappstream.so.1.2.3>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libjson-glib-1.0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libjson-glib-1.0.so.0.1000.8> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libjson-glib-1.0.so.0.1000.8>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libjson-glib-1.0.so.0.1000.8>, {st_mode=S_IFREG|0755, st_size=170016, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 168408, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libjson-glib-1.0.so.0.1000.8>, 0) = 0x7f165f087000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165f090000, 90112, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libjson-glib-1.0.so.0.1000.8>, 0x9000) = 0x7f165f090000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165f0a6000, 36864, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libjson-glib-1.0.so.0.1000.8>, 0x1f000) = 0x7f165f0a6000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165f0af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libjson-glib-1.0.so.0.1000.8>, 0x28000) = 0x7f165f0af000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libjson-glib-1.0.so.0.1000.8>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libostree-1.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libostree-1.so.1.0.0> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libostree-1.so.1.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libostree-1.so.1.0.0>, {st_mode=S_IFREG|0755, st_size=1198488, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 1197576, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libostree-1.so.1.0.0>, 0) = 0x7f165ef62000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165ef7c000, 761856, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libostree-1.so.1.0.0>, 0x1a000) = 0x7f165ef7c000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165f036000, 315392, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libostree-1.so.1.0.0>, 0xd4000) = 0x7f165f036000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165f083000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libostree-1.so.1.0.0>, 0x121000) = 0x7f165f083000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libostree-1.so.1.0.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libsystemd.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libsystemd.so.0.45.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libsystemd.so.0.45.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libsystemd.so.0.45.0>, {st_mode=S_IFREG|0755, st_size=1345056, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165ef60000 <0.000015>
+59231<flatpak> 17:22:41 mmap(NULL, 1349864, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libsystemd.so.0.45.0>, 0) = 0x7f165ee16000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165ee2b000, 892928, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsystemd.so.0.45.0>, 0x15000) = 0x7f165ee2b000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165ef05000, 323584, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsystemd.so.0.45.0>, 0xef000) = 0x7f165ef05000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165ef54000, 45056, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsystemd.so.0.45.0>, 0x13d000) = 0x7f165ef54000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165ef5f000, 2280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165ef5f000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libsystemd.so.0.45.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libpolkit-agent-1.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libpolkit-agent-1.so.0.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libpolkit-agent-1.so.0.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libpolkit-agent-1.so.0.0.0>, {st_mode=S_IFREG|0755, st_size=47056, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 45160, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libpolkit-agent-1.so.0.0.0>, 0) = 0x7f165ee0a000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165ee0e000, 16384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-agent-1.so.0.0.0>, 0x4000) = 0x7f165ee0e000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165ee12000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-agent-1.so.0.0.0>, 0x8000) = 0x7f165ee12000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165ee14000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-agent-1.so.0.0.0>, 0xa000) = 0x7f165ee14000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libpolkit-agent-1.so.0.0.0>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libpolkit-gobject-1.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libpolkit-gobject-1.so.0.0.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libpolkit-gobject-1.so.0.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libpolkit-gobject-1.so.0.0.0>, {st_mode=S_IFREG|0755, st_size=141264, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 139656, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libpolkit-gobject-1.so.0.0.0>, 0) = 0x7f165ede7000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165edef000, 65536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-gobject-1.so.0.0.0>, 0x8000) = 0x7f165edef000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165edff000, 36864, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-gobject-1.so.0.0.0>, 0x18000) = 0x7f165edff000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165ee08000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpolkit-gobject-1.so.0.0.0>, 0x21000) = 0x7f165ee08000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libpolkit-gobject-1.so.0.0.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libdconf.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libdconf.so.1.0.0> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libdconf.so.1.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libdconf.so.1.0.0>, {st_mode=S_IFREG|0755, st_size=67616, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 65776, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libdconf.so.1.0.0>, 0) = 0x7f165edd6000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165edda000, 32768, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdconf.so.1.0.0>, 0x4000) = 0x7f165edda000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165ede2000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdconf.so.1.0.0>, 0xc000) = 0x7f165ede2000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165ede5000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdconf.so.1.0.0>, 0xf000) = 0x7f165ede5000 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/libdconf.so.1.0.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgpgme.so.45", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgpgme.so.45.3.1> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgpgme.so.45.3.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgpgme.so.45.3.1>, {st_mode=S_IFREG|0755, st_size=347176, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 345424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgpgme.so.45.3.1>, 0) = 0x7f165ed81000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165ed87000, 253952, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpgme.so.45.3.1>, 0x6000) = 0x7f165ed87000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165edc5000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpgme.so.45.3.1>, 0x44000) = 0x7f165edc5000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165edd3000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpgme.so.45.3.1>, 0x52000) = 0x7f165edd3000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgpgme.so.45.3.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libarchive.so.13", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libarchive.so.13.8.11> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libarchive.so.13.8.11>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libarchive.so.13.8.11>, {st_mode=S_IFREG|0755, st_size=948176, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 950336, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libarchive.so.13.8.11>, 0) = 0x7f165ec98000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165eca7000, 696320, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libarchive.so.13.8.11>, 0xf000) = 0x7f165eca7000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165ed51000, 172032, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libarchive.so.13.8.11>, 0xb9000) = 0x7f165ed51000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165ed7b000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libarchive.so.13.8.11>, 0xe2000) = 0x7f165ed7b000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libarchive.so.13.8.11>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcurl.so.4", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcurl.so.4.8.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libcurl.so.4.8.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libcurl.so.4.8.0>, {st_mode=S_IFREG|0755, st_size=1128144, ...}) = 0 <0.000009>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165ec96000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 1131440, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcurl.so.4.8.0>, 0) = 0x7f165eb81000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165eb8e000, 856064, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcurl.so.4.8.0>, 0xd000) = 0x7f165eb8e000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165ec5f000, 188416, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcurl.so.4.8.0>, 0xde000) = 0x7f165ec5f000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165ec8d000, 32768, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcurl.so.4.8.0>, 0x10b000) = 0x7f165ec8d000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165ec95000, 944, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165ec95000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libcurl.so.4.8.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libseccomp.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libseccomp.so.2.6.2> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libseccomp.so.2.6.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libseccomp.so.2.6.2>, {st_mode=S_IFREG|0755, st_size=178192, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 180320, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libseccomp.so.2.6.2>, 0) = 0x7f165eb54000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165eb56000, 61440, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libseccomp.so.2.6.2>, 0x2000) = 0x7f165eb56000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165eb65000, 106496, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libseccomp.so.2.6.2>, 0x11000) = 0x7f165eb65000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165eb7f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libseccomp.so.2.6.2>, 0x2a000) = 0x7f165eb7f000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libseccomp.so.2.6.2>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libxml2.so.16", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libxml2.so.16.1.4> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libxml2.so.16.1.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libxml2.so.16.1.4>, {st_mode=S_IFREG|0755, st_size=1326024, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 1328184, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libxml2.so.16.1.4>, 0) = 0x7f165ea0f000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165ea29000, 905216, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxml2.so.16.1.4>, 0x1a000) = 0x7f165ea29000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165eb06000, 274432, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxml2.so.16.1.4>, 0xf7000) = 0x7f165eb06000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165eb49000, 40960, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxml2.so.16.1.4>, 0x13a000) = 0x7f165eb49000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165eb53000, 1080, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165eb53000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libxml2.so.16.1.4>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libzstd.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libzstd.so.1.6.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libzstd.so.1.6.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libzstd.so.1.6.0>, {st_mode=S_IFREG|0755, st_size=755656, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 757784, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libzstd.so.1.6.0>, 0) = 0x7f165e955000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e95e000, 655360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libzstd.so.1.6.0>, 0x9000) = 0x7f165e95e000 <0.000021>
+59231<flatpak> 17:22:41 mmap(0x7f165e9fe000, 61440, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libzstd.so.1.6.0>, 0xa9000) = 0x7f165e9fe000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165ea0d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libzstd.so.1.6.0>, 0xb7000) = 0x7f165ea0d000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libzstd.so.1.6.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libmalcontent-0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libmalcontent-0.so.0.14.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libmalcontent-0.so.0.14.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libmalcontent-0.so.0.14.0>, {st_mode=S_IFREG|0755, st_size=124968, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 123272, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libmalcontent-0.so.0.14.0>, 0) = 0x7f165e936000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e93d000, 57344, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmalcontent-0.so.0.14.0>, 0x7000) = 0x7f165e93d000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165e94b000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmalcontent-0.so.0.14.0>, 0x15000) = 0x7f165e94b000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e953000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmalcontent-0.so.0.14.0>, 0x1d000) = 0x7f165e953000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libmalcontent-0.so.0.14.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libXau.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libXau.so.6.0.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libXau.so.6.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libXau.so.6.0.0>, {st_mode=S_IFREG|0755, st_size=14232, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 16424, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libXau.so.6.0.0>, 0) = 0x7f165e931000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e932000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libXau.so.6.0.0>, 0x1000) = 0x7f165e932000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e933000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libXau.so.6.0.0>, 0x2000) = 0x7f165e933000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e934000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libXau.so.6.0.0>, 0x2000) = 0x7f165e934000 <0.000020>
+59231<flatpak> 17:22:41 close(3</usr/lib/libXau.so.6.0.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libwayland-client.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libwayland-client.so.0.26.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libwayland-client.so.0.26.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libwayland-client.so.0.26.0>, {st_mode=S_IFREG|0755, st_size=60168, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e92f000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 62288, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libwayland-client.so.0.26.0>, 0) = 0x7f165e91f000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e922000, 28672, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libwayland-client.so.0.26.0>, 0x3000) = 0x7f165e922000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e929000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libwayland-client.so.0.26.0>, 0xa000) = 0x7f165e929000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e92c000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libwayland-client.so.0.26.0>, 0xc000) = 0x7f165e92c000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libwayland-client.so.0.26.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgcc_s.so.1> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgcc_s.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgcc_s.so.1>, {st_mode=S_IFREG|0644, st_size=182512, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 180712, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0) = 0x7f165e8f2000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e8f6000, 143360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x4000) = 0x7f165e8f6000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165e919000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x27000) = 0x7f165e919000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e91d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x2b000) = 0x7f165e91d000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgcc_s.so.1>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libc.so.6> <0.000012>
+59231<flatpak> 17:22:41 read(3</usr/lib/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\300y\2\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2215072, ...}) = 0 <0.000019>
+59231<flatpak> 17:22:41 mmap(NULL, 2239312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0) = 0x7f165e600000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e624000, 1552384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x24000) = 0x7f165e624000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e79f000, 483328, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x19f000) = 0x7f165e79f000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e815000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x214000) = 0x7f165e815000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e81b000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165e81b000 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/libc.so.6>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libpcre2-8.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libpcre2-8.so.0.17.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libpcre2-8.so.0.17.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libpcre2-8.so.0.17.0>, {st_mode=S_IFREG|0755, st_size=715048, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 713208, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libpcre2-8.so.0.17.0>, 0) = 0x7f165e843000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e846000, 516096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpcre2-8.so.0.17.0>, 0x3000) = 0x7f165e846000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e8c4000, 180224, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpcre2-8.so.0.17.0>, 0x81000) = 0x7f165e8c4000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e8f0000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpcre2-8.so.0.17.0>, 0xad000) = 0x7f165e8f0000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libpcre2-8.so.0.17.0>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgmodule-2.0.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgmodule-2.0.so.0.9000.2> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgmodule-2.0.so.0.9000.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgmodule-2.0.so.0.9000.2>, {st_mode=S_IFREG|0755, st_size=22464, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 24712, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgmodule-2.0.so.0.9000.2>, 0) = 0x7f165e83c000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e83e000, 8192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgmodule-2.0.so.0.9000.2>, 0x2000) = 0x7f165e83e000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e840000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgmodule-2.0.so.0.9000.2>, 0x4000) = 0x7f165e840000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e841000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgmodule-2.0.so.0.9000.2>, 0x4000) = 0x7f165e841000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgmodule-2.0.so.0.9000.2>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libz.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libz.so.1.4> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libz.so.1.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libz.so.1.4>, {st_mode=S_IFREG|0755, st_size=108560, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 106512, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libz.so.1.4>, 0) = 0x7f165e5e5000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e5e8000, 65536, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libz.so.1.4>, 0x3000) = 0x7f165e5e8000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e5f8000, 24576, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libz.so.1.4>, 0x13000) = 0x7f165e5f8000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e5fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libz.so.1.4>, 0x19000) = 0x7f165e5fe000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libz.so.1.4>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libmount.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libmount.so.1.1.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libmount.so.1.1.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libmount.so.1.1.0>, {st_mode=S_IFREG|0755, st_size=379488, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e83a000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 377440, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libmount.so.1.1.0>, 0) = 0x7f165e588000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e592000, 258048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmount.so.1.1.0>, 0xa000) = 0x7f165e592000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e5d1000, 69632, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmount.so.1.1.0>, 0x49000) = 0x7f165e5d1000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e5e2000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libmount.so.1.1.0>, 0x5a000) = 0x7f165e5e2000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libmount.so.1.1.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libffi.so.8", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libffi.so.8.5.3> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libffi.so.8.5.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libffi.so.8.5.3>, {st_mode=S_IFREG|0755, st_size=55600, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 58648, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libffi.so.8.5.3>, 0) = 0x7f165e82b000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e82d000, 36864, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libffi.so.8.5.3>, 0x2000) = 0x7f165e82d000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e836000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libffi.so.8.5.3>, 0xb000) = 0x7f165e836000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e838000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libffi.so.8.5.3>, 0xc000) = 0x7f165e838000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libffi.so.8.5.3>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libm.so.6> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libm.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libm.so.6>, {st_mode=S_IFREG|0755, st_size=1268336, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 1270088, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0) = 0x7f165e451000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e461000, 638976, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0x10000) = 0x7f165e461000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e4fd000, 561152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0xac000) = 0x7f165e4fd000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e586000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0x134000) = 0x7f165e586000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libm.so.6>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libxmlb.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libxmlb.so.2.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libxmlb.so.2.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libxmlb.so.2.0.0>, {st_mode=S_IFREG|0755, st_size=206960, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 209264, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libxmlb.so.2.0.0>, 0) = 0x7f165e41d000 <0.000012>
+59231<flatpak> 17:22:41 mmap(0x7f165e425000, 126976, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxmlb.so.2.0.0>, 0x8000) = 0x7f165e425000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e444000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxmlb.so.2.0.0>, 0x27000) = 0x7f165e444000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e44f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libxmlb.so.2.0.0>, 0x31000) = 0x7f165e44f000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libxmlb.so.2.0.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libfyaml.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libfyaml.so.0.9.6> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libfyaml.so.0.9.6>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libfyaml.so.0.9.6>, {st_mode=S_IFREG|0755, st_size=822400, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 824616, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libfyaml.so.0.9.6>, 0) = 0x7f165e353000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e35f000, 675840, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libfyaml.so.0.9.6>, 0xc000) = 0x7f165e35f000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e404000, 90112, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libfyaml.so.0.9.6>, 0xb1000) = 0x7f165e404000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e41a000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libfyaml.so.0.9.6>, 0xc6000) = 0x7f165e41a000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libfyaml.so.0.9.6>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libstemmer.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libstemmer.so.0.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libstemmer.so.0.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libstemmer.so.0.0.0>, {st_mode=S_IFREG|0644, st_size=457064, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 455008, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libstemmer.so.0.0.0>, 0) = 0x7f165e2e3000 <0.000012>
+59231<flatpak> 17:22:41 mmap(0x7f165e2e4000, 208896, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstemmer.so.0.0.0>, 0x1000) = 0x7f165e2e4000 <0.000020>
+59231<flatpak> 17:22:41 mmap(0x7f165e317000, 233472, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstemmer.so.0.0.0>, 0x34000) = 0x7f165e317000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e350000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstemmer.so.0.0.0>, 0x6d000) = 0x7f165e350000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libstemmer.so.0.0.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e829000 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgpg-error.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgpg-error.so.0.43.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgpg-error.so.0.43.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgpg-error.so.0.43.0>, {st_mode=S_IFREG|0755, st_size=182488, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 184760, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgpg-error.so.0.43.0>, 0) = 0x7f165e2b5000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e2ba000, 114688, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpg-error.so.0.43.0>, 0x5000) = 0x7f165e2ba000 <0.000021>
+59231<flatpak> 17:22:41 mmap(0x7f165e2d6000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpg-error.so.0.43.0>, 0x21000) = 0x7f165e2d6000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e2e1000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgpg-error.so.0.43.0>, 0x2b000) = 0x7f165e2e1000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgpg-error.so.0.43.0>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/liblzma.so.5", O_RDONLY|O_CLOEXEC) = 3</usr/lib/liblzma.so.5.8.5> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/liblzma.so.5.8.5>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/liblzma.so.5.8.5>, {st_mode=S_IFREG|0755, st_size=223440, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 221400, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/liblzma.so.5.8.5>, 0) = 0x7f165e27e000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e282000, 151552, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblzma.so.5.8.5>, 0x4000) = 0x7f165e282000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e2a7000, 49152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblzma.so.5.8.5>, 0x29000) = 0x7f165e2a7000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e2b3000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblzma.so.5.8.5>, 0x35000) = 0x7f165e2b3000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/liblzma.so.5.8.5>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcrypto.so.4", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcrypto.so.4> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libcrypto.so.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libcrypto.so.4>, {st_mode=S_IFREG|0755, st_size=6015152, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 6029920, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcrypto.so.4>, 0) = 0x7f165dc00000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165dc50000, 3952640, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypto.so.4>, 0x50000) = 0x7f165dc50000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165e015000, 1261568, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypto.so.4>, 0x415000) = 0x7f165e015000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e149000, 479232, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypto.so.4>, 0x548000) = 0x7f165e149000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e1be000, 8800, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165e1be000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libcrypto.so.4>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libsodium.so.26", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libsodium.so.26.4.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libsodium.so.26.4.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000020>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libsodium.so.26.4.0>, {st_mode=S_IFREG|0755, st_size=483200, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 481464, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libsodium.so.26.4.0>, 0) = 0x7f165e208000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e217000, 339968, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsodium.so.26.4.0>, 0xf000) = 0x7f165e217000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e26a000, 73728, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsodium.so.26.4.0>, 0x62000) = 0x7f165e26a000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e27c000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libsodium.so.26.4.0>, 0x74000) = 0x7f165e27c000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libsodium.so.26.4.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libavahi-common.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libavahi-common.so.3.5.4> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libavahi-common.so.3.5.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libavahi-common.so.3.5.4>, {st_mode=S_IFREG|0755, st_size=55704, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 57936, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libavahi-common.so.3.5.4>, 0) = 0x7f165e1f9000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e1fc000, 24576, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-common.so.3.5.4>, 0x3000) = 0x7f165e1fc000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165e202000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-common.so.3.5.4>, 0x9000) = 0x7f165e202000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e206000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-common.so.3.5.4>, 0xc000) = 0x7f165e206000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libavahi-common.so.3.5.4>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libavahi-client.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libavahi-client.so.3.2.9> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libavahi-client.so.3.2.9>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libavahi-client.so.3.2.9>, {st_mode=S_IFREG|0755, st_size=75992, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e827000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 74008, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libavahi-client.so.3.2.9>, 0) = 0x7f165e1e6000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e1e9000, 40960, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-client.so.3.2.9>, 0x3000) = 0x7f165e1e9000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e1f3000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-client.so.3.2.9>, 0xd000) = 0x7f165e1f3000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e1f7000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-client.so.3.2.9>, 0x11000) = 0x7f165e1f7000 <0.000028>
+59231<flatpak> 17:22:41 close(3</usr/lib/libavahi-client.so.3.2.9>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libavahi-glib.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libavahi-glib.so.1.0.2> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libavahi-glib.so.1.0.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libavahi-glib.so.1.0.2>, {st_mode=S_IFREG|0755, st_size=14360, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 16552, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libavahi-glib.so.1.0.2>, 0) = 0x7f165e1e1000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165e1e2000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-glib.so.1.0.2>, 0x1000) = 0x7f165e1e2000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e1e3000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-glib.so.1.0.2>, 0x2000) = 0x7f165e1e3000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e1e4000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libavahi-glib.so.1.0.2>, 0x2000) = 0x7f165e1e4000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libavahi-glib.so.1.0.2>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcomposefs.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcomposefs.so.1.4.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libcomposefs.so.1.4.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libcomposefs.so.1.4.0>, {st_mode=S_IFREG|0755, st_size=67624, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 69656, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcomposefs.so.1.4.0>, 0) = 0x7f165e1cf000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e1d2000, 40960, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcomposefs.so.1.4.0>, 0x3000) = 0x7f165e1d2000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e1dc000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcomposefs.so.1.4.0>, 0xd000) = 0x7f165e1dc000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e1df000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcomposefs.so.1.4.0>, 0xf000) = 0x7f165e1df000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libcomposefs.so.1.4.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libassuan.so.9", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libassuan.so.9.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libassuan.so.9.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libassuan.so.9.0.0>, {st_mode=S_IFREG|0755, st_size=80048, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 82272, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libassuan.so.9.0.0>, 0) = 0x7f165dbeb000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165dbef000, 45056, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libassuan.so.9.0.0>, 0x4000) = 0x7f165dbef000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dbfa000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libassuan.so.9.0.0>, 0xf000) = 0x7f165dbfa000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165dbfe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libassuan.so.9.0.0>, 0x12000) = 0x7f165dbfe000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libassuan.so.9.0.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libacl.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libacl.so.1.2.2400> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libacl.so.1.2.2400>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libacl.so.1.2.2400>, {st_mode=S_IFREG|0755, st_size=42960, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 45112, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libacl.so.1.2.2400>, 0) = 0x7f165e1c3000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165e1c5000, 24576, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libacl.so.1.2.2400>, 0x2000) = 0x7f165e1c5000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165e1cb000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libacl.so.1.2.2400>, 0x8000) = 0x7f165e1cb000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165e1cd000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libacl.so.1.2.2400>, 0x9000) = 0x7f165e1cd000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libacl.so.1.2.2400>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/liblz4.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/liblz4.so.1.11.1> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/liblz4.so.1.11.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/liblz4.so.1.11.1>, {st_mode=S_IFREG|0755, st_size=174024, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e825000 <0.000013>
+59231<flatpak> 17:22:41 mmap(NULL, 176144, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/liblz4.so.1.11.1>, 0) = 0x7f165dbbf000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165dbc2000, 147456, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblz4.so.1.11.1>, 0x3000) = 0x7f165dbc2000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dbe6000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblz4.so.1.11.1>, 0x27000) = 0x7f165dbe6000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dbe9000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/liblz4.so.1.11.1>, 0x29000) = 0x7f165dbe9000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/liblz4.so.1.11.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libbz2.so.1.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libbz2.so.1.0.8> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libbz2.so.1.0.8>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libbz2.so.1.0.8>, {st_mode=S_IFREG|0755, st_size=74720, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 76840, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libbz2.so.1.0.8>, 0) = 0x7f165dbac000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165dbae000, 53248, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbz2.so.1.0.8>, 0x2000) = 0x7f165dbae000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165dbbb000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbz2.so.1.0.8>, 0xf000) = 0x7f165dbbb000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165dbbd000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbz2.so.1.0.8>, 0x10000) = 0x7f165dbbd000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libbz2.so.1.0.8>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libnghttp3.so.9", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libnghttp3.so.9.9.1> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libnghttp3.so.9.9.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libnghttp3.so.9.9.1>, {st_mode=S_IFREG|0755, st_size=160768, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 163200, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libnghttp3.so.9.9.1>, 0) = 0x7f165db84000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165db87000, 86016, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp3.so.9.9.1>, 0x3000) = 0x7f165db87000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165db9c000, 53248, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp3.so.9.9.1>, 0x18000) = 0x7f165db9c000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165dba9000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp3.so.9.9.1>, 0x24000) = 0x7f165dba9000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libnghttp3.so.9.9.1>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libngtcp2_crypto_ossl.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, {st_mode=S_IFREG|0755, st_size=47064, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 49248, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, 0) = 0x7f165db77000 <0.000012>
+59231<flatpak> 17:22:41 mmap(0x7f165db7a000, 24576, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, 0x3000) = 0x7f165db7a000 <0.000025>
+59231<flatpak> 17:22:41 mmap(0x7f165db80000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, 0x9000) = 0x7f165db80000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165db82000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>, 0xa000) = 0x7f165db82000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libngtcp2_crypto_ossl.so.0.3.2>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libngtcp2.so.16", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libngtcp2.so.16.12.0> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libngtcp2.so.16.12.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libngtcp2.so.16.12.0>, {st_mode=S_IFREG|0755, st_size=374768, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 377216, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libngtcp2.so.16.12.0>, 0) = 0x7f165db1a000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165db1e000, 294912, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2.so.16.12.0>, 0x4000) = 0x7f165db1e000 <0.000022>
+59231<flatpak> 17:22:41 mmap(0x7f165db66000, 61440, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2.so.16.12.0>, 0x4c000) = 0x7f165db66000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165db75000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libngtcp2.so.16.12.0>, 0x5a000) = 0x7f165db75000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libngtcp2.so.16.12.0>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libnghttp2.so.14", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libnghttp2.so.14.30.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libnghttp2.so.14.30.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libnghttp2.so.14.30.0>, {st_mode=S_IFREG|0755, st_size=165928, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 168224, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libnghttp2.so.14.30.0>, 0) = 0x7f165daf0000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165daf4000, 90112, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp2.so.14.30.0>, 0x4000) = 0x7f165daf4000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165db0a000, 49152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp2.so.14.30.0>, 0x1a000) = 0x7f165db0a000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165db16000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libnghttp2.so.14.30.0>, 0x25000) = 0x7f165db16000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libnghttp2.so.14.30.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libidn2.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libidn2.so.0.4.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libidn2.so.0.4.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000015>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libidn2.so.0.4.0>, {st_mode=S_IFREG|0755, st_size=133064, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e823000 <0.000015>
+59231<flatpak> 17:22:41 mmap(NULL, 135184, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libidn2.so.0.4.0>, 0) = 0x7f165dace000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dad0000, 16384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libidn2.so.0.4.0>, 0x2000) = 0x7f165dad0000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dad4000, 106496, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libidn2.so.0.4.0>, 0x6000) = 0x7f165dad4000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165daee000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libidn2.so.0.4.0>, 0x1f000) = 0x7f165daee000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libidn2.so.0.4.0>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libssh2.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libssh2.so.1.0.1> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libssh2.so.1.0.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libssh2.so.1.0.1>, {st_mode=S_IFREG|0755, st_size=317984, ...}) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 316016, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libssh2.so.1.0.1>, 0) = 0x7f165da80000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165da86000, 229376, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssh2.so.1.0.1>, 0x6000) = 0x7f165da86000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165dabe000, 53248, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssh2.so.1.0.1>, 0x3e000) = 0x7f165dabe000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165dacb000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssh2.so.1.0.1>, 0x4b000) = 0x7f165dacb000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libssh2.so.1.0.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libpsl.so.5", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libpsl.so.5.3.5> <0.000016>
+59231<flatpak> 17:22:41 read(3</usr/lib/libpsl.so.5.3.5>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libpsl.so.5.3.5>, {st_mode=S_IFREG|0755, st_size=75640, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 77840, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libpsl.so.5.3.5>, 0) = 0x7f165da6c000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165da6e000, 8192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpsl.so.5.3.5>, 0x2000) = 0x7f165da6e000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165da70000, 57344, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpsl.so.5.3.5>, 0x4000) = 0x7f165da70000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165da7e000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libpsl.so.5.3.5>, 0x11000) = 0x7f165da7e000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libpsl.so.5.3.5>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libssl.so.4", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libssl.so.4> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libssl.so.4>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libssl.so.4>, {st_mode=S_IFREG|0755, st_size=1163384, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 1161352, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libssl.so.4>, 0) = 0x7f165d950000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d965000, 835584, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssl.so.4>, 0x15000) = 0x7f165d965000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165da31000, 184320, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssl.so.4>, 0xe1000) = 0x7f165da31000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165da5e000, 57344, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libssl.so.4>, 0x10e000) = 0x7f165da5e000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libssl.so.4>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgssapi_krb5.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgssapi_krb5.so.2.2> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libgssapi_krb5.so.2.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libgssapi_krb5.so.2.2>, {st_mode=S_IFREG|0755, st_size=360736, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 359176, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgssapi_krb5.so.2.2>, 0) = 0x7f165d8f8000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d901000, 262144, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgssapi_krb5.so.2.2>, 0x9000) = 0x7f165d901000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d941000, 49152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgssapi_krb5.so.2.2>, 0x49000) = 0x7f165d941000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165d94d000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgssapi_krb5.so.2.2>, 0x55000) = 0x7f165d94d000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libgssapi_krb5.so.2.2>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libbrotlidec.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libbrotlidec.so.1.2.1> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libbrotlidec.so.1.2.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libbrotlidec.so.1.2.1>, {st_mode=S_IFREG|0755, st_size=59264, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 61456, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libbrotlidec.so.1.2.1>, 0) = 0x7f165d8e8000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d8e9000, 40960, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlidec.so.1.2.1>, 0x1000) = 0x7f165d8e9000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d8f3000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlidec.so.1.2.1>, 0xb000) = 0x7f165d8f3000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d8f6000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlidec.so.1.2.1>, 0xd000) = 0x7f165d8f6000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libbrotlidec.so.1.2.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165e1c1000 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libicuuc.so.78", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libicuuc.so.78.3> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libicuuc.so.78.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libicuuc.so.78.3>, {st_mode=S_IFREG|0755, st_size=2144304, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 2151480, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libicuuc.so.78.3>, 0) = 0x7f165d600000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d648000, 1167360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libicuuc.so.78.3>, 0x48000) = 0x7f165d648000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d765000, 602112, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libicuuc.so.78.3>, 0x165000) = 0x7f165d765000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d7f8000, 81920, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libicuuc.so.78.3>, 0x1f8000) = 0x7f165d7f8000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d80c000, 5176, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165d80c000 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/libicuuc.so.78.3>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libaccountsservice.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libaccountsservice.so.1.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libaccountsservice.so.1.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libaccountsservice.so.1.0.0>, {st_mode=S_IFREG|0755, st_size=129072, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 131296, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libaccountsservice.so.1.0.0>, 0) = 0x7f165d8c7000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d8cc000, 61440, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaccountsservice.so.1.0.0>, 0x5000) = 0x7f165d8cc000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d8db000, 32768, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaccountsservice.so.1.0.0>, 0x14000) = 0x7f165d8db000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d8e3000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libaccountsservice.so.1.0.0>, 0x1b000) = 0x7f165d8e3000 <0.000019>
+59231<flatpak> 17:22:41 close(3</usr/lib/libaccountsservice.so.1.0.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libblkid.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libblkid.so.1.1.0> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libblkid.so.1.1.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libblkid.so.1.1.0>, {st_mode=S_IFREG|0755, st_size=256896, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 258952, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libblkid.so.1.1.0>, 0) = 0x7f165d887000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d88c000, 167936, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libblkid.so.1.1.0>, 0x5000) = 0x7f165d88c000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d8b5000, 45056, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libblkid.so.1.1.0>, 0x2e000) = 0x7f165d8b5000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d8c0000, 28672, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libblkid.so.1.1.0>, 0x38000) = 0x7f165d8c0000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libblkid.so.1.1.0>) = 0 <0.000012>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libbrotlienc.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libbrotlienc.so.1.2.1> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libbrotlienc.so.1.2.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libbrotlienc.so.1.2.1>, {st_mode=S_IFREG|0755, st_size=801248, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 803368, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libbrotlienc.so.1.2.1>, 0) = 0x7f165d53b000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d53c000, 462848, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlienc.so.1.2.1>, 0x1000) = 0x7f165d53c000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d5ad000, 331776, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlienc.so.1.2.1>, 0x72000) = 0x7f165d5ad000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d5fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlienc.so.1.2.1>, 0xc2000) = 0x7f165d5fe000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libbrotlienc.so.1.2.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libdbus-1.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libdbus-1.so.3.38.5> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libdbus-1.so.3.38.5>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libdbus-1.so.3.38.5>, {st_mode=S_IFREG|0755, st_size=346296, ...}) = 0 <0.000018>
+59231<flatpak> 17:22:41 mmap(NULL, 348912, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libdbus-1.so.3.38.5>, 0) = 0x7f165d831000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165d83f000, 208896, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdbus-1.so.3.38.5>, 0xe000) = 0x7f165d83f000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165d872000, 73728, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdbus-1.so.3.38.5>, 0x41000) = 0x7f165d872000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d884000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libdbus-1.so.3.38.5>, 0x52000) = 0x7f165d884000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libdbus-1.so.3.38.5>) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d82f000 <0.000013>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libunistring.so.5", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libunistring.so.5.2.2> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libunistring.so.5.2.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libunistring.so.5.2.2>, {st_mode=S_IFREG|0755, st_size=2033712, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 2033928, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libunistring.so.5.2.2>, 0) = 0x7f165d34a000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165d359000, 282624, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libunistring.so.5.2.2>, 0xf000) = 0x7f165d359000 <0.000018>
+59231<flatpak> 17:22:41 mmap(0x7f165d39e000, 1671168, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libunistring.so.5.2.2>, 0x54000) = 0x7f165d39e000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d536000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libunistring.so.5.2.2>, 0x1ec000) = 0x7f165d536000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libunistring.so.5.2.2>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libkrb5.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libkrb5.so.3.3> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libkrb5.so.3.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libkrb5.so.3.3>, {st_mode=S_IFREG|0755, st_size=845896, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 844632, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libkrb5.so.3.3>, 0) = 0x7f165d27b000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d28c000, 458752, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5.so.3.3>, 0x11000) = 0x7f165d28c000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165d2fc000, 253952, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5.so.3.3>, 0x81000) = 0x7f165d2fc000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d33a000, 65536, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5.so.3.3>, 0xbf000) = 0x7f165d33a000 <0.000026>
+59231<flatpak> 17:22:41 close(3</usr/lib/libkrb5.so.3.3>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libk5crypto.so.3", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libk5crypto.so.3.1> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libk5crypto.so.3.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libk5crypto.so.3.1>, {st_mode=S_IFREG|0755, st_size=182320, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 184360, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libk5crypto.so.3.1>, 0) = 0x7f165d24d000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d250000, 114688, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libk5crypto.so.3.1>, 0x3000) = 0x7f165d250000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d26c000, 49152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libk5crypto.so.3.1>, 0x1f000) = 0x7f165d26c000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d278000, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libk5crypto.so.3.1>, 0x2a000) = 0x7f165d278000 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/libk5crypto.so.3.1>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcom_err.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcom_err.so.2.1> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libcom_err.so.2.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libcom_err.so.2.1>, {st_mode=S_IFREG|0755, st_size=18376, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 20552, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcom_err.so.2.1>, 0) = 0x7f165d829000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d82b000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcom_err.so.2.1>, 0x2000) = 0x7f165d82b000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165d82c000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcom_err.so.2.1>, 0x3000) = 0x7f165d82c000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d82d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcom_err.so.2.1>, 0x3000) = 0x7f165d82d000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libcom_err.so.2.1>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libkrb5support.so.0", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libkrb5support.so.0.1> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libkrb5support.so.0.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libkrb5support.so.0.1>, {st_mode=S_IFREG|0755, st_size=55544, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 57904, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libkrb5support.so.0.1>, 0) = 0x7f165d81a000 <0.000024>
+59231<flatpak> 17:22:41 mmap(0x7f165d81d000, 28672, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5support.so.0.1>, 0x3000) = 0x7f165d81d000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d824000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5support.so.0.1>, 0xa000) = 0x7f165d824000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165d827000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkrb5support.so.0.1>, 0xc000) = 0x7f165d827000 <0.000014>
+59231<flatpak> 17:22:41 close(3</usr/lib/libkrb5support.so.0.1>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libkeyutils.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libkeyutils.so.1.10> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libkeyutils.so.1.10>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libkeyutils.so.1.10>, {st_mode=S_IFREG|0755, st_size=22480, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d818000 <0.000013>
+59231<flatpak> 17:22:41 mmap(NULL, 24592, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libkeyutils.so.1.10>, 0) = 0x7f165d811000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d813000, 8192, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkeyutils.so.1.10>, 0x2000) = 0x7f165d813000 <0.000019>
+59231<flatpak> 17:22:41 mmap(0x7f165d815000, 4096, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkeyutils.so.1.10>, 0x4000) = 0x7f165d815000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d816000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libkeyutils.so.1.10>, 0x4000) = 0x7f165d816000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libkeyutils.so.1.10>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libresolv.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libresolv.so.2> <0.000013>
+59231<flatpak> 17:22:41 read(3</usr/lib/libresolv.so.2>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libresolv.so.2>, {st_mode=S_IFREG|0755, st_size=67904, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 75912, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libresolv.so.2>, 0) = 0x7f165d23a000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d23d000, 36864, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libresolv.so.2>, 0x3000) = 0x7f165d23d000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d246000, 12288, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libresolv.so.2>, 0xc000) = 0x7f165d246000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165d249000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libresolv.so.2>, 0xf000) = 0x7f165d249000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d24b000, 6280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165d24b000 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/libresolv.so.2>) = 0 <0.000015>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libbrotlicommon.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libbrotlicommon.so.1.2.1> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libbrotlicommon.so.1.2.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libbrotlicommon.so.1.2.1>, {st_mode=S_IFREG|0755, st_size=141264, ...}) = 0 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 139280, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libbrotlicommon.so.1.2.1>, 0) = 0x7f165d217000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d218000, 4096, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlicommon.so.1.2.1>, 0x1000) = 0x7f165d218000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165d219000, 126976, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlicommon.so.1.2.1>, 0x2000) = 0x7f165d219000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d238000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libbrotlicommon.so.1.2.1>, 0x21000) = 0x7f165d238000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libbrotlicommon.so.1.2.1>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libicudata.so.78", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libicudata.so.78.3> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libicudata.so.78.3>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libicudata.so.78.3>, {st_mode=S_IFREG|0755, st_size=33112920, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 33116160, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libicudata.so.78.3>, 0) = 0x7f165b200000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d194000, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libicudata.so.78.3>, 0x1f93000) = 0x7f165d194000 <0.000015>
+59231<flatpak> 17:22:41 close(3</usr/lib/libicudata.so.78.3>) = 0 <0.000010>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libstdc++.so.6.0.36> <0.000014>
+59231<flatpak> 17:22:41 read(3</usr/lib/libstdc++.so.6.0.36>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libstdc++.so.6.0.36>, {st_mode=S_IFREG|0755, st_size=2939928, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 2958016, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libstdc++.so.6.0.36>, 0) = 0x7f165ae00000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165ae9a000, 1585152, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstdc++.so.6.0.36>, 0x9a000) = 0x7f165ae9a000 <0.000016>
+59231<flatpak> 17:22:41 mmap(0x7f165b01d000, 655360, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstdc++.so.6.0.36>, 0x21d000) = 0x7f165b01d000 <0.000015>
+59231<flatpak> 17:22:41 mmap(0x7f165b0bd000, 73728, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libstdc++.so.6.0.36>, 0x2bc000) = 0x7f165b0bd000 <0.000023>
+59231<flatpak> 17:22:41 mmap(0x7f165b0cf000, 12992, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165b0cf000 <0.000013>
+59231<flatpak> 17:22:41 close(3</usr/lib/libstdc++.so.6.0.36>) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcrypt.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcrypt.so.2.0.0> <0.000015>
+59231<flatpak> 17:22:41 read(3</usr/lib/libcrypt.so.2.0.0>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/libcrypt.so.2.0.0>, {st_mode=S_IFREG|0755, st_size=174104, ...}) = 0 <0.000011>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d80f000 <0.000013>
+59231<flatpak> 17:22:41 mmap(NULL, 205056, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0) = 0x7f165d1e4000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d1e5000, 81920, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x1000) = 0x7f165d1e5000 <0.000017>
+59231<flatpak> 17:22:41 mmap(0x7f165d1f9000, 81920, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x15000) = 0x7f165d1f9000 <0.000014>
+59231<flatpak> 17:22:41 mmap(0x7f165d20d000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcrypt.so.2.0.0>, 0x29000) = 0x7f165d20d000 <0.000013>
+59231<flatpak> 17:22:41 mmap(0x7f165d20f000, 28928, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f165d20f000 <0.000011>
+59231<flatpak> 17:22:41 close(3</usr/lib/libcrypt.so.2.0.0>) = 0 <0.000010>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1e2000 <0.000014>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1e0000 <0.000013>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1de000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1dc000 <0.000012>
+59231<flatpak> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1d9000 <0.000012>
+59231<flatpak> 17:22:41 arch_prctl(ARCH_SET_FS, 0x7f165d1d9ac0) = 0 <0.000012>
+59231<flatpak> 17:22:41 set_tid_address(0x7f165d1da0e8) = 59231<flatpak> <0.000010>
+59231<flatpak> 17:22:41 set_robust_list(0x7f165d1d9da0, 24) = 0 <0.000010>
+59231<flatpak> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000013>
+59231<flatpak> 17:22:41 getrandom("\xef\x41\x37\xa5\xdf\xa7\xbd\xfe\xaf\xab\x97\xe1\xc2\x91\x31\x56", 16, GRND_NONBLOCK) = 16 <0.000011>
+59231<flatpak> 17:22:41 mprotect(0x7f165e815000, 16384, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165d20d000, 4096, PROT_READ) = 0 <0.000013>
+59231<flatpak> 17:22:41 mprotect(0x7f165e586000, 4096, PROT_READ) = 0 <0.000013>
+59231<flatpak> 17:22:41 mprotect(0x7f165e91d000, 4096, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f165d1d7000 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165b0bd000, 69632, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165d194000, 4096, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165d238000, 4096, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165d249000, 4096, PROT_READ) = 0 <0.000024>
+59231<flatpak> 17:22:41 mprotect(0x7f165d816000, 4096, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165d827000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165d82d000, 4096, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165d278000, 8192, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165d33a000, 57344, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165d536000, 16384, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165ef54000, 40960, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165d884000, 8192, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165d5fe000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165d8c0000, 24576, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e8f0000, 4096, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165f527000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165e838000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165f1de000, 12288, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165e841000, 4096, PROT_READ) = 0 <0.000012>
+59231<flatpak> 17:22:41 mprotect(0x7f165e5fe000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e5e2000, 8192, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165f3b9000, 36864, PROT_READ) = 0 <0.000027>
+59231<flatpak> 17:22:41 mprotect(0x7f165d8e3000, 16384, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165d7f8000, 77824, PROT_READ) = 0 <0.000021>
+59231<flatpak> 17:22:41 mprotect(0x7f165d8f6000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165d94d000, 8192, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165ea0d000, 4096, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165e149000, 471040, PROT_READ) = 0 <0.000040>
+59231<flatpak> 17:22:41 mprotect(0x7f165da5e000, 40960, PROT_READ) = 0 <0.000028>
+59231<flatpak> 17:22:41 mprotect(0x7f165daee000, 4096, PROT_READ) = 0 <0.000024>
+59231<flatpak> 17:22:41 mprotect(0x7f165da7e000, 4096, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165dacb000, 8192, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165db16000, 12288, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165db75000, 4096, PROT_READ) = 0 <0.000027>
+59231<flatpak> 17:22:41 mprotect(0x7f165db82000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165dba9000, 4096, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165dbbd000, 4096, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165dbe9000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e1cd000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e2e1000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165dbfe000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e1df000, 4096, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165e206000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e1e4000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e1f7000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165e27c000, 4096, PROT_READ) = 0 <0.000016>
+59231<flatpak> 17:22:41 mprotect(0x7f165e2b3000, 4096, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165e350000, 8192, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165e41a000, 8192, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165e44f000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165e92c000, 8192, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165e934000, 4096, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165e953000, 4096, PROT_READ) = 0 <0.000014>
+59231<flatpak> 17:22:41 mprotect(0x7f165eb49000, 36864, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165eb7f000, 4096, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165ec8d000, 28672, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x7f165ed7b000, 20480, PROT_READ) = 0 <0.000022>
+59231<flatpak> 17:22:41 mprotect(0x7f165edd3000, 4096, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 mprotect(0x7f165ede5000, 4096, PROT_READ) = 0 <0.000022>
+59231<flatpak> 17:22:41 mprotect(0x7f165ee08000, 4096, PROT_READ) = 0 <0.000019>
+59231<flatpak> 17:22:41 mprotect(0x7f165ee14000, 4096, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165f083000, 12288, PROT_READ) = 0 <0.000015>
+59231<flatpak> 17:22:41 mprotect(0x7f165f0af000, 4096, PROT_READ) = 0 <0.000017>
+59231<flatpak> 17:22:41 mprotect(0x7f165f16e000, 57344, PROT_READ) = 0 <0.000018>
+59231<flatpak> 17:22:41 mprotect(0x56461db0c000, 28672, PROT_READ) = 0 <0.000022>
+59231<flatpak> 17:22:41 mprotect(0x7f165f5a1000, 8192, PROT_READ) = 0 <0.000020>
+59231<flatpak> 17:22:41 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000011>
+59231<flatpak> 17:22:41 getrandom("\xa9\xd3\xe0\x7f\xac\xcd\xed\x23", 8, GRND_NONBLOCK) = 8 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165b0cf6bc, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 brk(NULL)       = 0x564628fed000 <0.000013>
+59231<flatpak> 17:22:41 brk(0x564629020000) = 0x564629020000 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 umask(022)      = 022 <0.000020>
+59231<flatpak> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=0x56461da08720, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f165e63e6f0}, NULL, 8) = 0 <0.000013>
+59231<flatpak> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=0x56461da08720, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f165e63e6f0}, NULL, 8) = 0 <0.000011>
+59231<flatpak> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x56461da08720, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f165e63e6f0}, NULL, 8) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/flatpak/installations.d", 0x7ffe958759e0, 0) = -1 ENOENT (No such file or directory) <0.000015>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</usr/lib/gio/modules> <0.000016>
+59231<flatpak> 17:22:41 fstat(3</usr/lib/gio/modules>, {st_mode=S_IFDIR|0755, st_size=144, ...}) = 0 <0.000014>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/giomodule.cache", {st_mode=S_IFREG|0644, st_size=150, ...}, 0) = 0 <0.000013>
+59231<flatpak> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/giomodule.cache", O_RDONLY|O_CLOEXEC) = 4</usr/lib/gio/modules/giomodule.cache> <0.000015>
+59231<flatpak> 17:22:41 fstat(4</usr/lib/gio/modules/giomodule.cache>, {st_mode=S_IFREG|0644, st_size=150, ...}) = 0 <0.000013>
+59231<flatpak> 17:22:41 read(4</usr/lib/gio/modules/giomodule.cache>, "libdconfsettings.so: gsettings-b"..., 150) = 150 <0.000014>
+59231<flatpak> 17:22:41 close(4</usr/lib/gio/modules/giomodule.cache>) = 0 <0.000013>
+59231<flatpak> 17:22:41 getdents64(3</usr/lib/gio/modules>, 0x56462900d0c0 /* 8 entries */, 32768) = 280 <0.000014>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/libdconfsettings.so", {st_mode=S_IFREG|0755, st_size=59432, ...}, 0) = 0 <0.000014>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/libgiognomeproxy.so", {st_mode=S_IFREG|0755, st_size=22472, ...}, 0) = 0 <0.000014>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/libgiognutls.so", {st_mode=S_IFREG|0755, st_size=120912, ...}, 0) = 0 <0.000014>
+59231<flatpak> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/usr/lib/gio/modules/libgiolibproxy.so", {st_mode=S_IFREG|0755, st_size=18376, ...}, 0) = 0 <0.000015>
+59231<flatpak> 17:22:41 getdents64(3</usr/lib/gio/modules>, 0x56462900d0c0 /* 0 entries */, 32768) = 0 <0.000012>
+59231<flatpak> 17:22:41 close(3</usr/lib/gio/modules>) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 access("/.flatpak-info", F_OK) = -1 ENOENT (No such file or directory) <0.000014>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000012>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 futex(0x7f165f528e18, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000013>
+59231<flatpak> 17:22:41 ioctl(1<pipe:[254323]>, TCGETS2, 0x7ffe95875a00) = -1 ENOTTY (Inappropriate ioctl for device) <0.000013>
+59231<flatpak> 17:22:41 fstat(1<pipe:[254323]>, {st_mode=S_IFIFO|0600, st_size=0, ...}) = 0 <0.000013>
+59231<flatpak> 17:22:41 write(1<pipe:[254323]>, "/var/lib/flatpak\n", 17) = 17 <0.000014>
+59231<flatpak> 17:22:41 exit_group(0)   = ?
+59231<flatpak> 17:22:41 +++ exited with 0 +++

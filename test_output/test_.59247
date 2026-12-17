@@ -1,0 +1,202 @@
+59247<bash> 17:22:41 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000018>
+59247<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 getpid()           = 59247<bash> <0.000008>
+59247<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000008>
+59247<bash> 17:22:41 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c4d30, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59247<bash> 17:22:41 dup2(4<pipe:[246448]>, 1</dev/pts/4<char 136:4>>) = 1<pipe:[246448]> <0.000012>
+59247<bash> 17:22:41 close(4<pipe:[246448]>) = 0 <0.000010>
+59247<bash> 17:22:41 close(3<pipe:[246448]>) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59247<bash> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000009>
+59247<bash> 17:22:41 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59247<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59247<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59247<bash> 17:22:41 execve("/usr/bin/starship", ["/usr/bin/starship", "init", "bash", "--print-full-init"], 0x55b32cbf0130 /* 27 vars */) = 0 <0.000186>
+59247<starship> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000012>
+59247<starship> 17:22:41 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=195679, ...}) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 195679, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f102777c000 <0.000013>
+59247<starship> 17:22:41 close(3</etc/ld.so.cache>) = 0 <0.000011>
+59247<starship> 17:22:41 brk(NULL)      = 0x563589792000 <0.000010>
+59247<starship> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f102777a000 <0.000013>
+59247<starship> 17:22:41 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000012>
+59247<starship> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libc.so.6> <0.000013>
+59247<starship> 17:22:41 read(3</usr/lib/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\300y\2\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59247<starship> 17:22:41 fstat(3</usr/lib/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2215072, ...}) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 2239312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0) = 0x7f1027400000 <0.000014>
+59247<starship> 17:22:41 mmap(0x7f1027424000, 1552384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x24000) = 0x7f1027424000 <0.000016>
+59247<starship> 17:22:41 mmap(0x7f102759f000, 483328, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x19f000) = 0x7f102759f000 <0.000015>
+59247<starship> 17:22:41 mmap(0x7f1027615000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x214000) = 0x7f1027615000 <0.000015>
+59247<starship> 17:22:41 mmap(0x7f102761b000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f102761b000 <0.000013>
+59247<starship> 17:22:41 close(3</usr/lib/libc.so.6>) = 0 <0.000010>
+59247<starship> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgcc_s.so.1> <0.000012>
+59247<starship> 17:22:41 read(3</usr/lib/libgcc_s.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59247<starship> 17:22:41 fstat(3</usr/lib/libgcc_s.so.1>, {st_mode=S_IFREG|0644, st_size=182512, ...}) = 0 <0.000010>
+59247<starship> 17:22:41 mmap(NULL, 180712, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0) = 0x7f102774d000 <0.000015>
+59247<starship> 17:22:41 mmap(0x7f1027751000, 143360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x4000) = 0x7f1027751000 <0.000016>
+59247<starship> 17:22:41 mmap(0x7f1027774000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x27000) = 0x7f1027774000 <0.000017>
+59247<starship> 17:22:41 mmap(0x7f1027778000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x2b000) = 0x7f1027778000 <0.000014>
+59247<starship> 17:22:41 close(3</usr/lib/libgcc_s.so.1>) = 0 <0.000010>
+59247<starship> 17:22:41 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/usr/lib/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libm.so.6> <0.000013>
+59247<starship> 17:22:41 read(3</usr/lib/libm.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000010>
+59247<starship> 17:22:41 fstat(3</usr/lib/libm.so.6>, {st_mode=S_IFREG|0755, st_size=1268336, ...}) = 0 <0.000012>
+59247<starship> 17:22:41 mmap(NULL, 1270088, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0) = 0x7f10272c9000 <0.000013>
+59247<starship> 17:22:41 mmap(0x7f10272d9000, 638976, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0x10000) = 0x7f10272d9000 <0.000018>
+59247<starship> 17:22:41 mmap(0x7f1027375000, 561152, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0xac000) = 0x7f1027375000 <0.000014>
+59247<starship> 17:22:41 mmap(0x7f10273fe000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libm.so.6>, 0x134000) = 0x7f10273fe000 <0.000014>
+59247<starship> 17:22:41 close(3</usr/lib/libm.so.6>) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f102774b000 <0.000012>
+59247<starship> 17:22:41 arch_prctl(ARCH_SET_FS, 0x7f102774bdc0) = 0 <0.000011>
+59247<starship> 17:22:41 set_tid_address(0x7f102774c3e8) = 59247<starship> <0.000010>
+59247<starship> 17:22:41 set_robust_list(0x7f102774c0a0, 24) = 0 <0.000010>
+59247<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000009>
+59247<starship> 17:22:41 getrandom("\xf0\x1c\x1d\x8a\x17\xcd\x75\xa9\x91\xf2\x23\x23\x36\xf1\x59\xb4", 16, GRND_NONBLOCK) = 16 <0.000011>
+59247<starship> 17:22:41 mprotect(0x7f1027615000, 16384, PROT_READ) = 0 <0.000015>
+59247<starship> 17:22:41 mprotect(0x7f10273fe000, 4096, PROT_READ) = 0 <0.000014>
+59247<starship> 17:22:41 mprotect(0x7f1027778000, 4096, PROT_READ) = 0 <0.000013>
+59247<starship> 17:22:41 mprotect(0x563576d92000, 204800, PROT_READ) = 0 <0.000018>
+59247<starship> 17:22:41 mprotect(0x7f10277f1000, 8192, PROT_READ) = 0 <0.000020>
+59247<starship> 17:22:41 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000012>
+59247<starship> 17:22:41 getrandom("\x20\xef\x6f\xaa\x16\xbb\xc6\x44", 8, GRND_NONBLOCK) = 8 <0.000011>
+59247<starship> 17:22:41 poll([{fd=0</dev/pts/4<char 136:4>>, events=0}, {fd=1<pipe:[246448]>, events=0}, {fd=2</dev/pts/4<char 136:4>>, events=0}], 3, 0) = 0 (Timeout) <0.000012>
+59247<starship> 17:22:41 rt_sigaction(SIGPIPE, {sa_handler=SIG_IGN, sa_mask=[PIPE], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f102743e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59247<starship> 17:22:41 brk(NULL)      = 0x563589792000 <0.000010>
+59247<starship> 17:22:41 brk(0x5635897b3000) = 0x5635897b3000 <0.000013>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/proc/self/maps", O_RDONLY|O_CLOEXEC) = 3</proc/59247/maps> <0.000018>
+59247<starship> 17:22:41 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000011>
+59247<starship> 17:22:41 fstat(3</proc/59247/maps>, {st_mode=S_IFREG|0444, st_size=0, ...}) = 0 <0.000011>
+59247<starship> 17:22:41 read(3</proc/59247/maps>, "56357628f000-563576485000 r--p 0"..., 1024) = 1024 <0.000019>
+59247<starship> 17:22:41 read(3</proc/59247/maps>, "  /usr/lib/libc.so.6\n7f102742400"..., 1024) = 1024 <0.000019>
+59247<starship> 17:22:41 read(3</proc/59247/maps>, "c000-7f10277ac000 r--p 00000000 "..., 1024) = 1024 <0.000018>
+59247<starship> 17:22:41 lseek(3</proc/59247/maps>, 0, SEEK_CUR) = 3072 <0.000011>
+59247<starship> 17:22:41 lseek(3</proc/59247/maps>, 3022, SEEK_SET) = 3022 <0.000026>
+59247<starship> 17:22:41 close(3</proc/59247/maps>) = 0 <0.000014>
+59247<starship> 17:22:41 sched_getaffinity(59247<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000012>
+59247<starship> 17:22:41 rt_sigaction(SIGSEGV, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59247<starship> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f1027748000 <0.000024>
+59247<starship> 17:22:41 mprotect(0x7f1027748000, 4096, PROT_NONE) = 0 <0.000013>
+59247<starship> 17:22:41 sigaltstack({ss_sp=0x7f1027749000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000011>
+59247<starship> 17:22:41 gettid()       = 59247<starship> <0.000011>
+59247<starship> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=0x563576cd88e0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_SIGINFO, sa_restorer=0x7f102743e6f0}, NULL, 8) = 0 <0.000012>
+59247<starship> 17:22:41 rt_sigaction(SIGBUS, NULL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59247<starship> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=0x563576cd88e0, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_SIGINFO, sa_restorer=0x7f102743e6f0}, NULL, 8) = 0 <0.000010>
+59247<starship> 17:22:41 mkdir("/home/jonah/.cache/starship", 0777) = -1 EEXIST (File exists) <0.000012>
+59247<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.cache/starship", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000013>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah/.cache/starship/session_.log", O_RDONLY|O_NONBLOCK|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000014>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x7f1027747000 <0.000016>
+59247<starship> 17:22:41 mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1027746000 <0.000012>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59247<starship> 17:22:41 getrandom("\xa6\xf9\xc8\x97\xa6\xd2\x7b\x2b\x3b\xb5\xdf\xa6\x37\x35\xe3\x9e\xba\x00\xcd\x01\x25\xb9\x23\xfb\x26\xa8\x26\x25\xf7\xa6\xd3\x01", 32, 0) = 32 <0.000012>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/proc/self/cgroup", O_RDONLY|O_CLOEXEC) = 3</proc/59247/cgroup> <0.000018>
+59247<starship> 17:22:41 statx(3</proc/59247/cgroup>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=0, ...}) = 0 <0.000013>
+59247<starship> 17:22:41 lseek(3</proc/59247/cgroup>, 0, SEEK_CUR) = 0 <0.000012>
+59247<starship> 17:22:41 read(3</proc/59247/cgroup>, "0::/user.slice/user-1000.slice/s"..., 128) = 48 <0.000014>
+59247<starship> 17:22:41 read(3</proc/59247/cgroup>, "", 80) = 0 <0.000011>
+59247<starship> 17:22:41 close(3</proc/59247/cgroup>) = 0 <0.000012>
+59247<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cgroup.controllers", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=0, ...}) = 0 <0.000017>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max", O_RDONLY|O_CLOEXEC) = 3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max> <0.000017>
+59247<starship> 17:22:41 statx(3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=0, ...}) = 0 <0.000012>
+59247<starship> 17:22:41 lseek(3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max>, 0, SEEK_CUR) = 0 <0.000011>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max>, "max 100000\n", 32) = 11 <0.000013>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max>, "", 32) = 0 <0.000011>
+59247<starship> 17:22:41 close(3</sys/fs/cgroup/user.slice/user-1000.slice/session-10.scope/cpu.max>) = 0 <0.000013>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/sys/fs/cgroup/user.slice/user-1000.slice/cpu.max", O_RDONLY|O_CLOEXEC) = 3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max> <0.000015>
+59247<starship> 17:22:41 statx(3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=0, ...}) = 0 <0.000012>
+59247<starship> 17:22:41 lseek(3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max>, 0, SEEK_CUR) = 0 <0.000011>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max>, "max 100000\n", 32) = 11 <0.000012>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max>, "", 32) = 0 <0.000011>
+59247<starship> 17:22:41 close(3</sys/fs/cgroup/user.slice/user-1000.slice/cpu.max>) = 0 <0.000013>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/sys/fs/cgroup/user.slice/cpu.max", O_RDONLY|O_CLOEXEC) = 3</sys/fs/cgroup/user.slice/cpu.max> <0.000015>
+59247<starship> 17:22:41 statx(3</sys/fs/cgroup/user.slice/cpu.max>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=0, ...}) = 0 <0.000011>
+59247<starship> 17:22:41 lseek(3</sys/fs/cgroup/user.slice/cpu.max>, 0, SEEK_CUR) = 0 <0.000011>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/cpu.max>, "max 100000\n", 32) = 11 <0.000012>
+59247<starship> 17:22:41 read(3</sys/fs/cgroup/user.slice/cpu.max>, "", 32) = 0 <0.000011>
+59247<starship> 17:22:41 close(3</sys/fs/cgroup/user.slice/cpu.max>) = 0 <0.000012>
+59247<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/sys/fs/cgroup/cpu.max", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000015>
+59247<starship> 17:22:41 sched_getaffinity(0, 128, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000011>
+59247<starship> 17:22:41 rt_sigaction(SIGRT_1, {sa_handler=0x7f1027495800, sa_mask=[], sa_flags=SA_RESTORER|SA_ONSTACK|SA_RESTART|SA_SIGINFO, sa_restorer=0x7f102743e6f0}, NULL, 8) = 0 <0.000010>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f10270c8000 <0.000015>
+59247<starship> 17:22:41 madvise(0x7f10270c8000, 4096, MADV_GUARD_INSTALL) = 0 <0.000015>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000019>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f10272c8ce8, parent_tid=0x7f10272c8990, exit_signal=0, stack=0x7f10270c8000, stack_size=0x1ffd40, tls=0x7f10272c86c0} => {parent_tid=[59248<starship>]}, 88) = 59248<starship> <0.000083>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f1026ec7000 <0.000011>
+59247<starship> 17:22:41 madvise(0x7f1026ec7000, 4096, MADV_GUARD_INSTALL) = 0 <0.000010>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000030>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f10270c7ce8, parent_tid=0x7f10270c7990, exit_signal=0, stack=0x7f1026ec7000, stack_size=0x1ffd40, tls=0x7f10270c76c0} => {parent_tid=[59249<starship>]}, 88) = 59249<starship> <0.000084>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000020>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f1026cc6000 <0.000023>
+59247<starship> 17:22:41 madvise(0x7f1026cc6000, 4096, MADV_GUARD_INSTALL) = 0 <0.000046>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000028>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f1026ec6ce8, parent_tid=0x7f1026ec6990, exit_signal=0, stack=0x7f1026cc6000, stack_size=0x1ffd40, tls=0x7f1026ec66c0} => {parent_tid=[59250<starship>]}, 88) = 59250<starship> <0.000083>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000061>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f1026ac5000 <0.000051>
+59247<starship> 17:22:41 madvise(0x7f1026ac5000, 4096, MADV_GUARD_INSTALL) = 0 <0.000041>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000036>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f1026cc5ce8, parent_tid=0x7f1026cc5990, exit_signal=0, stack=0x7f1026ac5000, stack_size=0x1ffd40, tls=0x7f1026cc56c0} => {parent_tid=[59251<starship>]}, 88) = 59251<starship> <0.000174>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000057>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f10268c4000 <0.000062>
+59247<starship> 17:22:41 madvise(0x7f10268c4000, 4096, MADV_GUARD_INSTALL) = 0 <0.000080>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000067>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f1026ac4ce8, parent_tid=0x7f1026ac4990, exit_signal=0, stack=0x7f10268c4000, stack_size=0x1ffd40, tls=0x7f1026ac46c0} => {parent_tid=[59252<starship>]}, 88) = 59252<starship> <0.000191>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000067>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f10266c3000 <0.000071>
+59247<starship> 17:22:41 madvise(0x7f10266c3000, 4096, MADV_GUARD_INSTALL) = 0 <0.000080>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000070>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f10268c3ce8, parent_tid=0x7f10268c3990, exit_signal=0, stack=0x7f10266c3000, stack_size=0x1ffd40, tls=0x7f10268c36c0} => {parent_tid=[59253<starship>]}, 88) = 59253<starship> <0.000219>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000032>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f10264c2000 <0.000100>
+59247<starship> 17:22:41 madvise(0x7f10264c2000, 4096, MADV_GUARD_INSTALL) = 0 <0.000080>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000092>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f10266c2ce8, parent_tid=0x7f10266c2990, exit_signal=0, stack=0x7f10264c2000, stack_size=0x1ffd40, tls=0x7f10266c26c0} => {parent_tid=[59254<starship>]}, 88) = 59254<starship> <0.000216>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000038>
+59247<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f10262c1000 <0.000054>
+59247<starship> 17:22:41 madvise(0x7f10262c1000, 4096, MADV_GUARD_INSTALL) = 0 <0.000085>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000072>
+59247<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7f10264c1ce8, parent_tid=0x7f10264c1990, exit_signal=0, stack=0x7f10262c1000, stack_size=0x1ffd40, tls=0x7f10264c16c0} => {parent_tid=[59255<starship>]}, 88) = 59255<starship> <0.000242>
+59247<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000084>
+59247<starship> 17:22:41 futex(0x563589798e48, FUTEX_WAIT_BITSET_PRIVATE, 2, NULL, FUTEX_BITSET_MATCH_ANY) = -1 EAGAIN (Resource temporarily unavailable) <0.000106>
+59247<starship> 17:22:41 futex(0x563589798e48, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000054>
+59247<starship> 17:22:41 futex(0x563589798e80, FUTEX_WAIT_BITSET_PRIVATE, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0 <0.000549>
+59247<starship> 17:22:41 ioctl(1<pipe:[246448]>, TIOCGWINSZ, 0x7ffe50036cc8) = -1 ENOTTY (Inappropriate ioctl for device) <0.000076>
+59247<starship> 17:22:41 ioctl(2</dev/pts/4<char 136:4>>, TIOCGWINSZ, {ws_row=39, ws_col=80, ws_xpixel=960, ws_ypixel=975}) = 0 <0.000072>
+59247<starship> 17:22:41 ioctl(2</dev/pts/4<char 136:4>>, TIOCGWINSZ, {ws_row=39, ws_col=80, ws_xpixel=960, ws_ypixel=975}) = 0 <0.000073>
+59247<starship> 17:22:41 getcwd("/home/jonah", 512) = 12 <0.000067>
+59247<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/usr/local/sbin/starship", AT_STATX_SYNC_AS_STAT, STATX_ALL, 0x7ffe50040ea0) = -1 ENOENT (No such file or directory) <0.000068>
+59247<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/usr/local/bin/starship", AT_STATX_SYNC_AS_STAT, STATX_ALL, 0x7ffe50040ea0) = -1 ENOENT (No such file or directory) <0.000066>
+59247<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/usr/bin/starship", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0755, stx_size=11748360, ...}) = 0 <0.000054>
+59247<starship> 17:22:41 access("/usr/bin/starship", X_OK) = 0 <0.000070>
+59247<starship> 17:22:41 write(1<pipe:[246448]>, "# We use PROMPT_COMMAND and the "..., 8147) = 8147 <0.000060>
+59247<starship> 17:22:41 exit_group(0)  = ?
+59247<starship> 17:22:41 +++ exited with 0 +++

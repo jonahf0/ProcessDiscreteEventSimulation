@@ -1,0 +1,49 @@
+59347<bash> 17:22:43 set_robust_list(0x7f949b575e60, 24) = 0 <0.000039>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000020>
+59347<bash> 17:22:43 getpid()           = 59347<bash> <0.000018>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000028>
+59347<bash> 17:22:43 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000023>
+59347<bash> 17:22:43 rt_sigaction(SIGTTIN, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000020>
+59347<bash> 17:22:43 rt_sigaction(SIGTTOU, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000025>
+59347<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000024>
+59347<bash> 17:22:43 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000019>
+59347<bash> 17:22:43 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f949b23e6f0}, {sa_handler=0x558405bbdd70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000024>
+59347<bash> 17:22:43 rt_sigaction(SIGCHLD, {sa_handler=0x558405bbdd70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000013>
+59347<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=0x558405be95d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000013>
+59347<bash> 17:22:43 dup2(4<pipe:[258144]>, 1<pipe:[258142]>) = 1<pipe:[258144]> <0.000022>
+59347<bash> 17:22:43 close(4<pipe:[258144]>) = 0 <0.000015>
+59347<bash> 17:22:43 close(3<pipe:[258144]>) = 0 <0.000017>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000010>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000009>
+59347<bash> 17:22:43 fcntl(0<pipe:[258141]>, F_GETFD) = 0 <0.000008>
+59347<bash> 17:22:43 pipe2([3<pipe:[256433]>, 4<pipe:[256433]>], 0) = 0 <0.000015>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, NULL, [CHLD], 8) = 0 <0.000010>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [CHLD], 8) = 0 <0.000011>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, ~[], [INT TERM CHLD], 8) = 0 <0.000009>
+59347<bash> 17:22:43 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f949b575e50) = 59350<bash> <0.000225>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000037>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0 <0.000063>
+59347<bash> 17:22:43 close(4<pipe:[256433]>) = 0 <0.000051>
+59347<bash> 17:22:43 close(4)           = -1 EBADF (Bad file descriptor) <0.000057>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, NULL, [CHLD], 8) = 0 <0.000039>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, [INT TERM CHLD], [CHLD], 8) = 0 <0.000039>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, ~[], [INT TERM CHLD], 8) = 0 <0.000050>
+59347<bash> 17:22:43 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f949b575e50) = 59352<bash> <0.000196>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000084>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0 <0.000072>
+59347<bash> 17:22:43 close(3<pipe:[256433]>) = 0 <0.000070>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, [CHLD], [CHLD], 8) = 0 <0.000085>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0 <0.000062>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_BLOCK, [CHLD], [CHLD], 8) = 0 <0.000076>
+59347<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=0x558405bb9350, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=0x558405be95d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000078>
+59347<bash> 17:22:43 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 59350 <0.011022>
+59347<bash> 17:22:43 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 59352 <0.000325>
+59347<bash> 17:22:43 rt_sigaction(SIGINT, {sa_handler=0x558405be95d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, {sa_handler=0x558405bb9350, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7f949b23e6f0}, 8) = 0 <0.000022>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [CHLD], NULL, 8) = 0 <0.000020>
+59347<bash> 17:22:43 close(3)           = -1 EBADF (Bad file descriptor) <0.000012>
+59347<bash> 17:22:43 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59347<bash> 17:22:43 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59350, si_uid=1000, si_status=0, si_utime=0, si_stime=0} ---
+59347<bash> 17:22:43 wait4(-1, 0x7ffdd5ecb7d4, WNOHANG, NULL) = -1 ECHILD (No child processes) <0.000010>
+59347<bash> 17:22:43 rt_sigreturn({mask=[]}) = 0 <0.000011>
+59347<bash> 17:22:43 exit_group(0)      = ?
+59347<bash> 17:22:43 +++ exited with 0 +++

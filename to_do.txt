@@ -11,6 +11,12 @@ use Design of Experiments to measure sensitivity of factors like:
 	other pressures
 
 could also use DoE to measure importance of specific events, syscalls, etc.
+^^^ used linear mixed-effects models to calculate do a regression of the average effects on the process population while accounting for natural variation unique to a process
+
+
+USE HIDDEN MARKOV MODELS
+	A = A[i][j] is the probability of transitioning to a particular state
+	B[state][observ] is the probability of seeing a particular observation during a state	
 
 to measure:
 	disturbance in the expected model
@@ -27,10 +33,19 @@ verify this model against a real process:
 then put the model into different series of pertubations
 	significant bandwidth issues from data exfilration
 	shared library hijacking
+	strace situtations (could be used as a definitive comparison), using something like 3snake too
 	etc.
 
 map the pertubtations to a specific attack or expected problem
 
 map which parts of the process state are most sensitive to pertubations
+
+arguments for:
+	DES provides opportunities to quickly use a model for rapid experimentation that reflects realistic scenarios	
+	why does auditd + systrace matter? what does the combination support?
+		not using strace in production helps to relieve delays
+		auditd-only has limited insights into process states and syscalls without a model
+	generating tables for comparison of events and their sensitivity
+	mention how to compensate for unobservable states (state1 --> hidden states --> state2)
 
 

@@ -1,0 +1,112 @@
+59320<bash> 17:22:42 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000016>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 getpid()           = 59320<bash> <0.000015>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000008>
+59320<bash> 17:22:42 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59320<bash> 17:22:42 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000015>
+59320<bash> 17:22:42 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59320<bash> 17:22:42 setpgid(59320<bash>, 59320) = 0 <0.000014>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, [CHLD TSTP TTIN TTOU], [], 8) = 0 <0.000012>
+59320<bash> 17:22:42 ioctl(255</dev/pts/4<char 136:4>>, TIOCSPGRP, [59320]) = 0 <0.000012>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59320<bash> 17:22:42 close(4<pipe:[258137]>) = 0 <0.000014>
+59320<bash> 17:22:42 read(3<pipe:[258137]>, "", 1) = 0 <0.000011>
+59320<bash> 17:22:42 close(3<pipe:[258137]>) = 0 <0.000015>
+59320<bash> 17:22:42 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59320<bash> 17:22:42 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59320<bash> 17:22:42 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000011>
+59320<bash> 17:22:42 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59320<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59320<bash> 17:22:42 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000020>
+59320<bash> 17:22:42 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59320<bash> 17:22:42 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c4d30, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000012>
+59320<bash> 17:22:42 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59320<bash> 17:22:42 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59320<bash> 17:22:42 execve("/usr/bin/ls", ["ls", "--color=auto"], 0x55b32cc064f0 /* 31 vars */) = 0 <0.000168>
+59320<ls> 17:22:42 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000012>
+59320<ls> 17:22:42 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=195679, ...}) = 0 <0.000010>
+59320<ls> 17:22:42 mmap(NULL, 195679, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7f1b24042000 <0.000013>
+59320<ls> 17:22:42 close(3</etc/ld.so.cache>) = 0 <0.000010>
+59320<ls> 17:22:42 brk(NULL)            = 0x562f53af5000 <0.000010>
+59320<ls> 17:22:42 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1b24040000 <0.000015>
+59320<ls> 17:22:42 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000012>
+59320<ls> 17:22:42 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000013>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, "/usr/lib/libcap.so.2", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libcap.so.2.78> <0.000017>
+59320<ls> 17:22:42 read(3</usr/lib/libcap.so.2.78>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\320{\0\0\0\0\0\0"..., 1024) = 1024 <0.000013>
+59320<ls> 17:22:42 fstat(3</usr/lib/libcap.so.2.78>, {st_mode=S_IFREG|0755, st_size=43064, ...}) = 0 <0.000011>
+59320<ls> 17:22:42 mmap(NULL, 45128, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libcap.so.2.78>, 0) = 0x7f1b24034000 <0.000016>
+59320<ls> 17:22:42 mmap(0x7f1b24037000, 20480, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap.so.2.78>, 0x3000) = 0x7f1b24037000 <0.000018>
+59320<ls> 17:22:42 mmap(0x7f1b2403c000, 8192, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap.so.2.78>, 0x8000) = 0x7f1b2403c000 <0.000016>
+59320<ls> 17:22:42 mmap(0x7f1b2403e000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libcap.so.2.78>, 0x9000) = 0x7f1b2403e000 <0.000016>
+59320<ls> 17:22:42 close(3</usr/lib/libcap.so.2.78>) = 0 <0.000010>
+59320<ls> 17:22:42 newfstatat(AT_FDCWD</home/jonah>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libc.so.6> <0.000014>
+59320<ls> 17:22:42 read(3</usr/lib/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\300y\2\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59320<ls> 17:22:42 fstat(3</usr/lib/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2215072, ...}) = 0 <0.000012>
+59320<ls> 17:22:42 mmap(NULL, 2239312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0) = 0x7f1b23e00000 <0.000014>
+59320<ls> 17:22:42 mmap(0x7f1b23e24000, 1552384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x24000) = 0x7f1b23e24000 <0.000020>
+59320<ls> 17:22:42 mmap(0x7f1b23f9f000, 483328, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x19f000) = 0x7f1b23f9f000 <0.000016>
+59320<ls> 17:22:42 mmap(0x7f1b24015000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x214000) = 0x7f1b24015000 <0.000017>
+59320<ls> 17:22:42 mmap(0x7f1b2401b000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7f1b2401b000 <0.000014>
+59320<ls> 17:22:42 close(3</usr/lib/libc.so.6>) = 0 <0.000011>
+59320<ls> 17:22:42 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f1b24031000 <0.000016>
+59320<ls> 17:22:42 arch_prctl(ARCH_SET_FS, 0x7f1b24031740) = 0 <0.000012>
+59320<ls> 17:22:42 set_tid_address(0x7f1b24031d68) = 59320<ls> <0.000013>
+59320<ls> 17:22:42 set_robust_list(0x7f1b24031a20, 24) = 0 <0.000013>
+59320<ls> 17:22:42 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000023>
+59320<ls> 17:22:42 getrandom("\xdc\x7c\x51\xfe\xb4\xf9\xa3\x3d\x42\xd7\xa1\xf1\x07\xa4\xaa\x2b", 16, GRND_NONBLOCK) = 16 <0.000012>
+59320<ls> 17:22:42 mprotect(0x7f1b24015000, 16384, PROT_READ) = 0 <0.000019>
+59320<ls> 17:22:42 mprotect(0x7f1b2403e000, 4096, PROT_READ) = 0 <0.000014>
+59320<ls> 17:22:42 mprotect(0x562f249f1000, 8192, PROT_READ) = 0 <0.000016>
+59320<ls> 17:22:42 mprotect(0x7f1b240b7000, 8192, PROT_READ) = 0 <0.000018>
+59320<ls> 17:22:42 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000013>
+59320<ls> 17:22:42 getrandom("\x30\xa1\xb7\x35\x1e\x49\x19\x8d", 8, GRND_NONBLOCK) = 8 <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, CAP_MAC_OVERRIDE) = 1 <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, 0x30 /* CAP_??? */) = -1 EINVAL (Invalid argument) <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, CAP_CHECKPOINT_RESTORE) = 1 <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, 0x2c /* CAP_??? */) = -1 EINVAL (Invalid argument) <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, 0x2a /* CAP_??? */) = -1 EINVAL (Invalid argument) <0.000012>
+59320<ls> 17:22:42 prctl(PR_CAPBSET_READ, 0x29 /* CAP_??? */) = -1 EINVAL (Invalid argument) <0.000013>
+59320<ls> 17:22:42 brk(NULL)            = 0x562f53af5000 <0.000012>
+59320<ls> 17:22:42 brk(0x562f53b16000)  = 0x562f53b16000 <0.000014>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = 3</usr/lib/locale/locale-archive> <0.000016>
+59320<ls> 17:22:42 fstat(3</usr/lib/locale/locale-archive>, {st_mode=S_IFREG|0644, st_size=3064432, ...}) = 0 <0.000013>
+59320<ls> 17:22:42 mmap(NULL, 3064432, PROT_READ, MAP_PRIVATE, 3</usr/lib/locale/locale-archive>, 0) = 0x7f1b23a00000 <0.000015>
+59320<ls> 17:22:42 close(3</usr/lib/locale/locale-archive>) = 0 <0.000010>
+59320<ls> 17:22:42 ioctl(1</dev/pts/4<char 136:4>>, TCGETS2, {c_iflag=ICRNL|IXON|IUTF8, c_oflag=NL0|CR0|TAB0|BS0|VT0|FF0|OPOST|ONLCR, c_cflag=B38400|CS8|CREAD, c_lflag=ISIG|ICANON|ECHO|ECHOE|ECHOK|IEXTEN|ECHOCTL|ECHOKE, ...}) = 0 <0.000021>
+59320<ls> 17:22:42 ioctl(1</dev/pts/4<char 136:4>>, TIOCGWINSZ, {ws_row=39, ws_col=80, ws_xpixel=960, ws_ypixel=975}) = 0 <0.000011>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, "/usr/lib/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3</usr/lib/gconv/gconv-modules.cache> <0.000014>
+59320<ls> 17:22:42 fstat(3</usr/lib/gconv/gconv-modules.cache>, {st_mode=S_IFREG|0644, st_size=27010, ...}) = 0 <0.000011>
+59320<ls> 17:22:42 mmap(NULL, 27010, PROT_READ, MAP_SHARED, 3</usr/lib/gconv/gconv-modules.cache>, 0) = 0x7f1b2402a000 <0.000013>
+59320<ls> 17:22:42 close(3</usr/lib/gconv/gconv-modules.cache>) = 0 <0.000011>
+59320<ls> 17:22:42 futex(0x7f1b2401a6ec, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000010>
+59320<ls> 17:22:42 openat(AT_FDCWD</home/jonah>, ".", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/jonah> <0.000013>
+59320<ls> 17:22:42 fstat(3</home/jonah>, {st_mode=S_IFDIR|0710, st_size=4096, ...}) = 0 <0.000011>
+59320<ls> 17:22:42 getdents64(3</home/jonah>, 0x562f53afb950 /* 90 entries */, 32768) = 2960 <0.000022>
+59320<ls> 17:22:42 getdents64(3</home/jonah>, 0x562f53afb950 /* 0 entries */, 32768) = 0 <0.000012>
+59320<ls> 17:22:42 close(3</home/jonah>) = 0 <0.000013>
+59320<ls> 17:22:42 fstat(1</dev/pts/4<char 136:4>>, {st_mode=S_IFCHR|0620, st_rdev=makedev(0x88, 0x4), ...}) = 0 <0.000010>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " aide.db\t    Downloads\t\t    Proj"..., 54) = 54 <0.000014>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " alacritty.tar.gz   Files.tar.gz"..., 59) = 59 <0.000010>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " cat.sh\t\t    go\t\t\t    RHCSA_jffi"..., 58) = 58 <0.000011>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " Code\t\t    jonah_final.tar.gz\t  "..., 68) = 68 <0.000009>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " Code.tar.gz\t   'KATHLEEN NORMAN"..., 65) = 65 <0.000014>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " data.csv\t    Music\t\t    testpas"..., 36) = 36 <0.000009>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " Desktop\t    persona.zip\t\t    te"..., 38) = 38 <0.000025>
+59320<ls> 17:22:42 write(1</dev/pts/4<char 136:4>>, " Documents\t    Pictures\t\t    tes"..., 38) = 38 <0.000009>
+59320<ls> 17:22:42 close(1</dev/pts/4<char 136:4>>) = 0 <0.000010>
+59320<ls> 17:22:42 close(2</dev/pts/4<char 136:4>>) = 0 <0.000012>
+59320<ls> 17:22:42 exit_group(0)        = ?
+59320<ls> 17:22:42 +++ exited with 0 +++

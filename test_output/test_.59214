@@ -1,0 +1,218 @@
+59214<sshd-session> 17:22:38 set_robust_list(0x7f3cd9267ae0, 24) = 0 <0.000018>
+59214<sshd-session> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000037>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000029>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000015>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000024>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000017>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGKILL, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 0x7ffd0f9a33c0, 8) = -1 EINVAL (Invalid argument) <0.000016>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_IGN, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER, sa_restorer=0x7f3cd903e6f0}, {sa_handler=0x5637a23276e0, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGSTKFLT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=~[KILL STOP RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGCONT, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGSTOP, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, 0x7ffd0f9a33c0, 8) = -1 EINVAL (Invalid argument) <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGURG, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGPROF, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGWINCH, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGIO, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000021>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGPWR, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_2, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_3, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_4, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000022>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_5, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_6, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_7, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_8, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000017>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_9, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_10, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_11, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000012>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_12, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_13, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_14, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_15, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_16, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000015>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_17, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000009>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_18, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000016>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_19, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_20, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_21, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000016>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_22, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000009>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_23, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000013>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_24, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000014>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_25, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_26, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000009>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_27, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_28, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_29, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_30, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_31, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigaction(SIGRT_32, {sa_handler=SIG_DFL, sa_mask=~[RTMIN RT_1], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7f3cd903e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0 <0.000011>
+59214<sshd-session> 17:22:38 openat(AT_FDCWD</>, "/dev/null", O_RDWR) = 12</dev/null<char 1:3>> <0.000017>
+59214<sshd-session> 17:22:38 dup2(12</dev/null<char 1:3>>, 0</dev/null<char 1:3>>) = 0</dev/null<char 1:3>> <0.000011>
+59214<sshd-session> 17:22:38 dup2(11<pipe:[258120]>, 1</dev/null<char 1:3>>) = 1<pipe:[258120]> <0.000011>
+59214<sshd-session> 17:22:38 close_range(3, 2147483647, 0) = 0 <0.000011>
+59214<sshd-session> 17:22:38 geteuid()  = 0 <0.000009>
+59214<sshd-session> 17:22:38 openat(AT_FDCWD</>, "/proc/sys/kernel/ngroups_max", O_RDONLY|O_CLOEXEC) = 3</proc/sys/kernel/ngroups_max> <0.000014>
+59214<sshd-session> 17:22:38 read(3</proc/sys/kernel/ngroups_max>, "65536\n", 31) = 6 <0.000011>
+59214<sshd-session> 17:22:38 close(3</proc/sys/kernel/ngroups_max>) = 0 <0.000011>
+59214<sshd-session> 17:22:38 newfstatat(AT_FDCWD</>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=359, ...}, 0) = 0 <0.000011>
+59214<sshd-session> 17:22:38 newfstatat(AT_FDCWD</>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=359, ...}, 0) = 0 <0.000012>
+59214<sshd-session> 17:22:38 openat(AT_FDCWD</>, "/etc/group", O_RDONLY|O_CLOEXEC) = 3</etc/group> <0.000012>
+59214<sshd-session> 17:22:38 fstat(3</etc/group>, {st_mode=S_IFREG|0644, st_size=1408, ...}) = 0 <0.000011>
+59214<sshd-session> 17:22:38 lseek(3</etc/group>, 0, SEEK_SET) = 0 <0.000010>
+59214<sshd-session> 17:22:38 read(3</etc/group>, "root:x:0:brltty,root\nsys:x:3:bin"..., 4096) = 1408 <0.000012>
+59214<sshd-session> 17:22:38 read(3</etc/group>, "", 4096) = 0 <0.000010>
+59214<sshd-session> 17:22:38 close(3</etc/group>) = 0 <0.000011>
+59214<sshd-session> 17:22:38 rt_sigprocmask(SIG_BLOCK, [HUP USR1 USR2 PIPE ALRM CHLD TSTP URG VTALRM PROF WINCH IO], [], 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000010>
+59214<sshd-session> 17:22:38 setgroups(1, [0]) = 0 <0.000013>
+59214<sshd-session> 17:22:38 setresgid(0, 0, 0) = 0 <0.000009>
+59214<sshd-session> 17:22:38 setresuid(0, 0, 0) = 0 <0.000010>
+59214<sshd-session> 17:22:38 execve("/usr/bin/userdbctl", ["/usr/bin/userdbctl", "ssh-authorized-keys", "jonah"], 0x5637bb025500 /* 5 vars */) = 0 <0.000300>
+59214<userdbctl> 17:22:38 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000013>
+59214<userdbctl> 17:22:38 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=195679, ...}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 mmap(NULL, 195679, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0x7fe638462000 <0.000013>
+59214<userdbctl> 17:22:38 close(3</etc/ld.so.cache>) = 0 <0.000011>
+59214<userdbctl> 17:22:38 brk(NULL)     = 0x556a4e58c000 <0.000011>
+59214<userdbctl> 17:22:38 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe638460000 <0.000011>
+59214<userdbctl> 17:22:38 access("/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000012>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/systemd/glibc-hwcaps/x86-64-v3/libsystemd-shared-262.2-1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000014>
+59214<userdbctl> 17:22:38 newfstatat(AT_FDCWD</>, "/usr/lib/systemd/glibc-hwcaps/x86-64-v3/", 0x7ffd5acced50, 0) = -1 ENOENT (No such file or directory) <0.000011>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/systemd/glibc-hwcaps/x86-64-v2/libsystemd-shared-262.2-1.so", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000030>
+59214<userdbctl> 17:22:38 newfstatat(AT_FDCWD</>, "/usr/lib/systemd/glibc-hwcaps/x86-64-v2/", 0x7ffd5acced50, 0) = -1 ENOENT (No such file or directory) <0.000012>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/systemd/libsystemd-shared-262.2-1.so", O_RDONLY|O_CLOEXEC) = 3</usr/lib/systemd/libsystemd-shared-262.2-1.so> <0.000013>
+59214<userdbctl> 17:22:38 read(3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000012>
+59214<userdbctl> 17:22:38 fstat(3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, {st_mode=S_IFREG|0755, st_size=6305672, ...}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 mmap(NULL, 6319120, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, 0) = 0x7fe637e00000 <0.000015>
+59214<userdbctl> 17:22:38 mmap(0x7fe637e85000, 3678208, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, 0x85000) = 0x7fe637e85000 <0.000017>
+59214<userdbctl> 17:22:38 mmap(0x7fe638207000, 1613824, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, 0x407000) = 0x7fe638207000 <0.000014>
+59214<userdbctl> 17:22:38 mmap(0x7fe638391000, 471040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/systemd/libsystemd-shared-262.2-1.so>, 0x590000) = 0x7fe638391000 <0.000016>
+59214<userdbctl> 17:22:38 mmap(0x7fe638404000, 11280, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe638404000 <0.000013>
+59214<userdbctl> 17:22:38 close(3</usr/lib/systemd/libsystemd-shared-262.2-1.so>) = 0 <0.000010>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/systemd/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000014>
+59214<userdbctl> 17:22:38 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000012>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libgcc_s.so.1> <0.000012>
+59214<userdbctl> 17:22:38 read(3</usr/lib/libgcc_s.so.1>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\0\0\0\0\0\0\0\0"..., 1024) = 1024 <0.000011>
+59214<userdbctl> 17:22:38 fstat(3</usr/lib/libgcc_s.so.1>, {st_mode=S_IFREG|0644, st_size=182512, ...}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 mmap(NULL, 180712, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0) = 0x7fe638433000 <0.000013>
+59214<userdbctl> 17:22:38 mmap(0x7fe638437000, 143360, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x4000) = 0x7fe638437000 <0.000015>
+59214<userdbctl> 17:22:38 mmap(0x7fe63845a000, 16384, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x27000) = 0x7fe63845a000 <0.000017>
+59214<userdbctl> 17:22:38 mmap(0x7fe63845e000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libgcc_s.so.1>, 0x2b000) = 0x7fe63845e000 <0.000013>
+59214<userdbctl> 17:22:38 close(3</usr/lib/libgcc_s.so.1>) = 0 <0.000011>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/systemd/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000012>
+59214<userdbctl> 17:22:38 newfstatat(AT_FDCWD</>, "/etc/ld.so.cache", {st_mode=S_IFREG|0644, st_size=195679, ...}, 0) = 0 <0.000011>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/usr/lib/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/libc.so.6> <0.000013>
+59214<userdbctl> 17:22:38 read(3</usr/lib/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0>\0\1\0\0\0\300y\2\0\0\0\0\0"..., 1024) = 1024 <0.000033>
+59214<userdbctl> 17:22:38 fstat(3</usr/lib/libc.so.6>, {st_mode=S_IFREG|0755, st_size=2215072, ...}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 mmap(NULL, 2239312, PROT_READ, MAP_PRIVATE|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0) = 0x7fe637a00000 <0.000014>
+59214<userdbctl> 17:22:38 mmap(0x7fe637a24000, 1552384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x24000) = 0x7fe637a24000 <0.000021>
+59214<userdbctl> 17:22:38 mmap(0x7fe637b9f000, 483328, PROT_READ, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x19f000) = 0x7fe637b9f000 <0.000014>
+59214<userdbctl> 17:22:38 mmap(0x7fe637c15000, 24576, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/libc.so.6>, 0x214000) = 0x7fe637c15000 <0.000014>
+59214<userdbctl> 17:22:38 mmap(0x7fe637c1b000, 31568, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0x7fe637c1b000 <0.000012>
+59214<userdbctl> 17:22:38 close(3</usr/lib/libc.so.6>) = 0 <0.000011>
+59214<userdbctl> 17:22:38 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe638431000 <0.000012>
+59214<userdbctl> 17:22:38 arch_prctl(ARCH_SET_FS, 0x7fe638431cc0) = 0 <0.000017>
+59214<userdbctl> 17:22:38 set_tid_address(0x7fe6384322e8) = 59214<userdbctl> <0.000009>
+59214<userdbctl> 17:22:38 set_robust_list(0x7fe638431fa0, 24) = 0 <0.000011>
+59214<userdbctl> 17:22:38 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000011>
+59214<userdbctl> 17:22:38 getrandom("\x68\x4d\x2f\xc4\x52\xe9\xa7\x3c\x48\xa7\x10\x1d\xa6\x57\x35\x38", 16, GRND_NONBLOCK) = 16 <0.000011>
+59214<userdbctl> 17:22:38 mprotect(0x7fe637c15000, 16384, PROT_READ) = 0 <0.000015>
+59214<userdbctl> 17:22:38 mprotect(0x7fe63845e000, 4096, PROT_READ) = 0 <0.000014>
+59214<userdbctl> 17:22:38 mprotect(0x7fe638391000, 462848, PROT_READ) = 0 <0.000023>
+59214<userdbctl> 17:22:38 mprotect(0x556a4c8d0000, 4096, PROT_READ) = 0 <0.000012>
+59214<userdbctl> 17:22:38 mprotect(0x7fe6384d7000, 8192, PROT_READ) = 0 <0.000016>
+59214<userdbctl> 17:22:38 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 getrandom("\x65\x1f\x0c\x03\xf4\xb9\xd2\xf9", 8, GRND_NONBLOCK) = 8 <0.000012>
+59214<userdbctl> 17:22:38 brk(NULL)     = 0x556a4e58c000 <0.000011>
+59214<userdbctl> 17:22:38 brk(0x556a4e5ad000) = 0x556a4e5ad000 <0.000012>
+59214<userdbctl> 17:22:38 getpid()      = 59214<userdbctl> <0.000011>
+59214<userdbctl> 17:22:38 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC|SOCK_NONBLOCK, 0) = 3<UNIX-STREAM:[234044]> <0.000016>
+59214<userdbctl> 17:22:38 connect(3<UNIX-STREAM:[234044]>, {sa_family=AF_UNIX, sun_path="/run/systemd/userdb/io.systemd.Multiplexer"}, 45) = 0 <0.000016>
+59214<userdbctl> 17:22:38 fstat(3<UNIX-STREAM:[234044->260132]>, {st_mode=S_IFSOCK|0777, st_size=0, ...}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 getsockopt(3<UNIX-STREAM:[234044->260132]>, SOL_SOCKET, SO_TYPE, [1], [4]) = 0 <0.000011>
+59214<userdbctl> 17:22:38 socket(AF_UNIX, SOCK_DGRAM|SOCK_CLOEXEC, 0) = 4<UNIX:[234045]> <0.000013>
+59214<userdbctl> 17:22:38 fcntl(4<UNIX:[234045]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000010>
+59214<userdbctl> 17:22:38 fgetxattr(4<UNIX:[234045]>, "user.testxxx", 0x556a4e58c810, 103) = -1 ENODATA (No data available) <0.000013>
+59214<userdbctl> 17:22:38 fcntl(4<UNIX:[234045]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000011>
+59214<userdbctl> 17:22:38 fsetxattr(4<UNIX:[234045]>, "user.testxxx", "1", 1, 0) = 0 <0.000014>
+59214<userdbctl> 17:22:38 close(4<UNIX:[234045]>) = 0 <0.000015>
+59214<userdbctl> 17:22:38 fcntl(3<UNIX-STREAM:[234044->260132]>, F_GETFL) = 0x802 (flags O_RDWR|O_NONBLOCK) <0.000011>
+59214<userdbctl> 17:22:38 fgetxattr(3<UNIX-STREAM:[234044->260132]>, "user.varlink", 0x556a4e58c810, 103) = -1 ENODATA (No data available) <0.000012>
+59214<userdbctl> 17:22:38 fcntl(3<UNIX-STREAM:[234044->260132]>, F_GETFL) = 0x802 (flags O_RDWR|O_NONBLOCK) <0.000009>
+59214<userdbctl> 17:22:38 fsetxattr(3<UNIX-STREAM:[234044->260132]>, "user.varlink", "client", 6, 0) = 0 <0.000012>
+59214<userdbctl> 17:22:38 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000010>
+59214<userdbctl> 17:22:38 mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_DROPPABLE|MAP_ANONYMOUS, -1, 0) = 0x7fe638430000 <0.000013>
+59214<userdbctl> 17:22:38 mmap(NULL, 4096, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe63842f000 <0.000011>
+59214<userdbctl> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000010>
+59214<userdbctl> 17:22:38 getrandom("\x52\x8d\x1c\x19\x0d\x5d\x4f\x2f\x58\x35\xac\xb2\x71\x02\x6d\x82\x65\x73\xc6\xb7\xad\xc7\xe8\x2e\xd0\xb6\xb8\x77\x63\xe1\x5c\xe5", 32, 0) = 32 <0.000011>
+59214<userdbctl> 17:22:38 futex(0x7fe638406bc0, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000010>
+59214<userdbctl> 17:22:38 epoll_create1(EPOLL_CLOEXEC) = 4<anon_inode:[eventpoll]> <0.000012>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_ADD, 3<UNIX-STREAM:[234044->260132]>, {events=0, data=0x556a4e58cb50}) = 0 <0.000015>
+59214<userdbctl> 17:22:38 timerfd_create(CLOCK_MONOTONIC, TFD_CLOEXEC|TFD_NONBLOCK) = 5<anon_inode:[timerfd]> <0.000011>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_ADD, 5<anon_inode:[timerfd]>, {events=EPOLLIN, data=0x556a4e58c8f0}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=863163751}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 gettid()      = 59214<userdbctl> <0.000010>
+59214<userdbctl> 17:22:38 futex(0x7fe638406854, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000011>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_MOD, 3<UNIX-STREAM:[234044->260132]>, {events=EPOLLIN|EPOLLOUT, data=0x556a4e58cb50}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/proc/sys/kernel/random/boot_id", O_RDONLY|O_NOCTTY|O_CLOEXEC) = 6</proc/sys/kernel/random/boot_id> <0.000015>
+59214<userdbctl> 17:22:38 read(6</proc/sys/kernel/random/boot_id>, "68e3599b-5a11-4559-989d-b472de61"..., 38) = 37 <0.000012>
+59214<userdbctl> 17:22:38 read(6</proc/sys/kernel/random/boot_id>, "", 1) = 0 <0.000013>
+59214<userdbctl> 17:22:38 close(6</proc/sys/kernel/random/boot_id>) = 0 <0.000011>
+59214<userdbctl> 17:22:38 timerfd_settime(5<anon_inode:[timerfd]>, TFD_TIMER_ABSTIME, {it_interval={tv_sec=0, tv_nsec=0}, it_value={tv_sec=17049, tv_nsec=31728000}}, NULL) = 0 <0.000013>
+59214<userdbctl> 17:22:38 epoll_pwait2(4<anon_inode:[eventpoll]>, [{events=EPOLLOUT, data=0x556a4e58cb50}], 8, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_REALTIME, {tv_sec=1797459758, tv_nsec=307680206}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=863609340}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=726624503}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 sendto(3<UNIX-STREAM:[234044->260132]>, "{\"method\":\"io.systemd.UserDataba"..., 120, MSG_DONTWAIT|MSG_NOSIGNAL, NULL, 0) = 120 <0.000013>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_MOD, 3<UNIX-STREAM:[234044->260132]>, {events=EPOLLIN, data=0x556a4e58cb50}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 epoll_pwait2(4<anon_inode:[eventpoll]>, [], 8, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 <0.000010>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_REALTIME, {tv_sec=1797459758, tv_nsec=307906354}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=863834510}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=726847786}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 mmap(NULL, 135168, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7fe63840e000 <0.000026>
+59214<userdbctl> 17:22:38 recvfrom(3<UNIX-STREAM:[234044->260132]>, 0x7fe63840e010, 135144, MSG_DONTWAIT, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable) <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=863990466}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 epoll_wait(4<anon_inode:[eventpoll]>, [{events=EPOLLIN, data=0x556a4e58cb50}], 8, -1) = 1 <0.000207>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_REALTIME, {tv_sec=1797459758, tv_nsec=308391753}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=864320398}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=727335560}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 recvfrom(3<UNIX-STREAM:[234044->260132]>, "{\"parameters\":{\"record\":{\"userNa"..., 135144, MSG_DONTWAIT, NULL, NULL) = 489 <0.000013>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_MOD, 3<UNIX-STREAM:[234044->260132]>, {events=0, data=0x556a4e58cb50}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 epoll_pwait2(4<anon_inode:[eventpoll]>, [], 8, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 <0.000011>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_REALTIME, {tv_sec=1797459758, tv_nsec=308614129}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=864542774}) = 0 <0.000010>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=727557866}) = 0 <0.000011>
+59214<userdbctl> 17:22:38 timerfd_settime(5<anon_inode:[timerfd]>, TFD_TIMER_ABSTIME, {it_interval={tv_sec=0, tv_nsec=0}, it_value={tv_sec=0, tv_nsec=0}}, NULL) = 0 <0.000011>
+59214<userdbctl> 17:22:38 epoll_pwait2(4<anon_inode:[eventpoll]>, [], 8, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 <0.000011>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_REALTIME, {tv_sec=1797459758, tv_nsec=308803958}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17003, tv_nsec=864734769}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=727749233}) = 0 <0.000012>
+59214<userdbctl> 17:22:38 openat(AT_FDCWD</>, "/etc/machine-id", O_RDONLY|O_NOCTTY|O_CLOEXEC) = 6</etc/machine-id> <0.000013>
+59214<userdbctl> 17:22:38 read(6</etc/machine-id>, "b30e609e23984541984822607a5269c2"..., 38) = 33 <0.000012>
+59214<userdbctl> 17:22:38 read(6</etc/machine-id>, "", 5) = 0 <0.000011>
+59214<userdbctl> 17:22:38 close(6</etc/machine-id>) = 0 <0.000012>
+59214<userdbctl> 17:22:38 epoll_ctl(4<anon_inode:[eventpoll]>, EPOLL_CTL_DEL, 3<UNIX-STREAM:[234044->260132]>, NULL) = 0 <0.000012>
+59214<userdbctl> 17:22:38 close(3<UNIX-STREAM:[234044->260132]>) = 0 <0.000014>
+59214<userdbctl> 17:22:38 munmap(0x7fe63840e000, 135168) = 0 <0.000017>
+59214<userdbctl> 17:22:38 close(4<anon_inode:[eventpoll]>) = 0 <0.000013>
+59214<userdbctl> 17:22:38 close(5<anon_inode:[timerfd]>) = 0 <0.000011>
+59214<userdbctl> 17:22:38 exit_group(0) = ?
+59214<userdbctl> 17:22:38 +++ exited with 0 +++

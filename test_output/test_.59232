@@ -1,0 +1,105 @@
+59232<bash> 17:22:41 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000017>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000012>
+59232<bash> 17:22:41 getpid()           = 59232<bash> <0.000010>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGTSTP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000015>
+59232<bash> 17:22:41 rt_sigaction(SIGTTIN, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000008>
+59232<bash> 17:22:41 rt_sigaction(SIGTTOU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGHUP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGILL, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000008>
+59232<bash> 17:22:41 rt_sigaction(SIGTRAP, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000009>
+59232<bash> 17:22:41 rt_sigaction(SIGABRT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000014>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000009>
+59232<bash> 17:22:41 rt_sigaction(SIGFPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000011>
+59232<bash> 17:22:41 rt_sigaction(SIGBUS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59232<bash> 17:22:41 rt_sigaction(SIGSEGV, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGSYS, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000014>
+59232<bash> 17:22:41 rt_sigaction(SIGPIPE, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59232<bash> 17:22:41 rt_sigaction(SIGALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGXCPU, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000015>
+59232<bash> 17:22:41 rt_sigaction(SIGXFSZ, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59232<bash> 17:22:41 rt_sigaction(SIGVTALRM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGUSR1, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGUSR2, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, NULL, 8) = 0 <0.000012>
+59232<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000019>
+59232<bash> 17:22:41 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000021>
+59232<bash> 17:22:41 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000014>
+59232<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59232<bash> 17:22:41 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000010>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000015>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000018>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000015>
+59232<bash> 17:22:41 dup2(3<pipe:[254323]>, 0</dev/pts/4<char 136:4>>) = 0<pipe:[254323]> <0.000014>
+59232<bash> 17:22:41 close(3<pipe:[254323]>) = 0 <0.000015>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, [CHLD], [], 8) = 0 <0.000015>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000006>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, NULL, [], 8) = 0 <0.000008>
+59232<bash> 17:22:41 ioctl(0<pipe:[254323]>, TCGETS2, 0x7ffcd7d17aa0) = -1 ENOTTY (Inappropriate ioctl for device) <0.000007>
+59232<bash> 17:22:41 lseek(0<pipe:[254323]>, 0, SEEK_CUR) = -1 ESPIPE (Illegal seek) <0.000010>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "h", 1) = 1 <0.000007>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "o", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "m", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "e", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "j", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "o", 1) = 1 <0.000013>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "n", 1) = 1 <0.000013>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000018>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "h", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, ".", 1) = 1 <0.000010>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "l", 1) = 1 <0.000014>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "o", 1) = 1 <0.000016>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "c", 1) = 1 <0.000019>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000016>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "l", 1) = 1 <0.000015>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000007>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "s", 1) = 1 <0.000007>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "h", 1) = 1 <0.000010>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "r", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "e", 1) = 1 <0.000009>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000010>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "f", 1) = 1 <0.000014>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "l", 1) = 1 <0.000015>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000014>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "t", 1) = 1 <0.000017>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "p", 1) = 1 <0.000014>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000007>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "k", 1) = 1 <0.000008>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "\n", 1) = 1 <0.000008>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000007>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, NULL, [], 8) = 0 <0.000016>
+59232<bash> 17:22:41 ioctl(0<pipe:[254323]>, TCGETS2, 0x7ffcd7d17aa0) = -1 ENOTTY (Inappropriate ioctl for device) <0.000015>
+59232<bash> 17:22:41 lseek(0<pipe:[254323]>, 0, SEEK_CUR) = -1 ESPIPE (Illegal seek) <0.000014>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.039886>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "v", 1) = 1 <0.000017>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000016>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "r", 1) = 1 <0.000016>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "l", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "i", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "b", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "/", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "f", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "l", 1) = 1 <0.000010>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000011>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "t", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "p", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "a", 1) = 1 <0.000013>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "k", 1) = 1 <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "\n", 1) = 1 <0.000011>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000012>
+59232<bash> 17:22:41 rt_sigprocmask(SIG_SETMASK, NULL, [], 8) = 0 <0.000018>
+59232<bash> 17:22:41 ioctl(0<pipe:[254323]>, TCGETS2, 0x7ffcd7d17aa0) = -1 ENOTTY (Inappropriate ioctl for device) <0.000012>
+59232<bash> 17:22:41 lseek(0<pipe:[254323]>, 0, SEEK_CUR) = -1 ESPIPE (Illegal seek) <0.000012>
+59232<bash> 17:22:41 read(0<pipe:[254323]>, "", 1) = 0 <0.000018>
+59232<bash> 17:22:41 write(1<pipe:[250616]>, "/home/jonah//.local/share/flatpa"..., 79) = 79 <0.000013>
+59232<bash> 17:22:41 exit_group(0)      = ?
+59232<bash> 17:22:41 +++ exited with 0 +++

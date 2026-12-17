@@ -1,0 +1,26 @@
+59296<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000122>
+59296<starship> 17:22:41 set_robust_list(0x7efe3c87e9a0, 24) = 0 <0.000093>
+59296<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000107>
+59296<starship> 17:22:41 gettid()       = 59296<starship> <0.000100>
+59296<starship> 17:22:41 sched_getaffinity(59296<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000101>
+59296<starship> 17:22:41 gettid()       = 59296<starship> <0.000086>
+59296<starship> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000124>
+59296<starship> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7efe3c279000 <0.000126>
+59296<starship> 17:22:41 mprotect(0x7efe3c279000, 4096, PROT_NONE) = 0 <0.000146>
+59296<starship> 17:22:41 sigaltstack({ss_sp=0x7efe3c27a000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000129>
+59296<starship> 17:22:41 fcntl(5<pipe:[256431]>, F_GETFL) = 0 (flags O_RDONLY) <0.000104>
+59296<starship> 17:22:41 fcntl(5<pipe:[256431]>, F_SETFL, O_RDONLY|O_NONBLOCK) = 0 <0.000117>
+59296<starship> 17:22:41 fcntl(7<pipe:[256432]>, F_GETFL) = 0 (flags O_RDONLY) <0.000126>
+59296<starship> 17:22:41 fcntl(7<pipe:[256432]>, F_SETFL, O_RDONLY|O_NONBLOCK) = 0 <0.000100>
+59296<starship> 17:22:41 poll([{fd=5<pipe:[256431]>, events=POLLIN}, {fd=7<pipe:[256432]>, events=POLLIN}], 2, -1) = 2 ([{fd=5, revents=POLLHUP}, {fd=7, revents=POLLHUP}]) <0.026001>
+59296<starship> 17:22:41 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59294<bash>, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+59296<starship> 17:22:41 read(5<pipe:[256431]>, "", 32) = 0 <0.000036>
+59296<starship> 17:22:41 read(7<pipe:[256432]>, "", 32) = 0 <0.000048>
+59296<starship> 17:22:41 close(5<pipe:[256431]>) = 0 <0.000034>
+59296<starship> 17:22:41 close(7<pipe:[256432]>) = 0 <0.000036>
+59296<starship> 17:22:41 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=8192}, NULL) = 0 <0.000026>
+59296<starship> 17:22:41 munmap(0x7efe3c279000, 12288) = 0 <0.000021>
+59296<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0 <0.000029>
+59296<starship> 17:22:41 madvise(0x7efe3c67e000, 2076672, MADV_DONTNEED) = 0 <0.000017>
+59296<starship> 17:22:41 exit(0)        = ?
+59296<starship> 17:22:41 +++ exited with 0 +++

@@ -1,0 +1,22 @@
+59299<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000113>
+59299<starship> 17:22:41 set_robust_list(0x7efe3c2789a0, 24) = 0 <0.000082>
+59299<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000078>
+59299<starship> 17:22:41 gettid()       = 59299<starship> <0.000075>
+59299<starship> 17:22:41 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7efe08000000 <0.000070>
+59299<starship> 17:22:41 munmap(0x7efe0c000000, 67108864) = 0 <0.000059>
+59299<starship> 17:22:41 mprotect(0x7efe08000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000058>
+59299<starship> 17:22:41 sched_getaffinity(59299<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000048>
+59299<starship> 17:22:41 gettid()       = 59299<starship> <0.000047>
+59299<starship> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000044>
+59299<starship> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7efe3c06f000 <0.000033>
+59299<starship> 17:22:41 mprotect(0x7efe3c06f000, 4096, PROT_NONE) = 0 <0.000034>
+59299<starship> 17:22:41 sigaltstack({ss_sp=0x7efe3c070000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000033>
+59299<starship> 17:22:41 waitid(P_PID, 59295<bash>, {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59295<bash>, si_uid=1000, si_status=1, si_utime=139630396013088 /* 1396303960130.88 s */, si_stime=139630421376758 /* 1396304213767.58 s */}, WEXITED|WSTOPPED|WNOWAIT, NULL) = 0 <0.022863>
+59299<starship> 17:22:41 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59295<bash>, si_uid=1000, si_status=1, si_utime=0, si_stime=0} ---
+59299<starship> 17:22:41 futex(0x55bfa2bea8c8, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000019>
+59299<starship> 17:22:41 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=8192}, NULL) = 0 <0.000015>
+59299<starship> 17:22:41 munmap(0x7efe3c06f000, 12288) = 0 <0.000023>
+59299<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0 <0.000030>
+59299<starship> 17:22:41 madvise(0x7efe3c078000, 2076672, MADV_DONTNEED) = 0 <0.000046>
+59299<starship> 17:22:41 exit(0)        = ?
+59299<starship> 17:22:41 +++ exited with 0 +++

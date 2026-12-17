@@ -1,0 +1,37 @@
+59282<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000067>
+59282<starship> 17:22:41 set_robust_list(0x7f16cbfff9a0, 24) = 0 <0.000044>
+59282<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000033>
+59282<starship> 17:22:41 gettid()       = 59282<starship> <0.000031>
+59282<starship> 17:22:41 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f16bc000000 <0.000034>
+59282<starship> 17:22:41 munmap(0x7f16c0000000, 67108864) = 0 <0.000028>
+59282<starship> 17:22:41 mprotect(0x7f16bc000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000028>
+59282<starship> 17:22:41 sched_getaffinity(59282<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000026>
+59282<starship> 17:22:41 gettid()       = 59282<starship> <0.000031>
+59282<starship> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000061>
+59282<starship> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f16e1033000 <0.000058>
+59282<starship> 17:22:41 mprotect(0x7f16e1033000, 4096, PROT_NONE) = 0 <0.000043>
+59282<starship> 17:22:41 sigaltstack({ss_sp=0x7f16e1034000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000036>
+59282<starship> 17:22:41 futex(0x55711142de50, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000047>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000040>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000043>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000030>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000026>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000036>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000022>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000025>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000023>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000027>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000022>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000024>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000040>
+59282<starship> 17:22:41 futex(0x55711142df08, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000038>
+59282<starship> 17:22:41 futex(0x55711142df88, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000062>
+59282<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah/.cache/starship", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/jonah/.cache/starship> <0.000101>
+59282<starship> 17:22:41 fstat(3</home/jonah/.cache/starship>, {st_mode=S_IFDIR|0755, st_size=6, ...}) = 0 <0.000096>
+59282<starship> 17:22:41 getdents64(3</home/jonah/.cache/starship>, 0x7f16bc001be0 /* 2 entries */, 32768) = 48 <0.000061>
+59282<starship> 17:22:41 getdents64(3</home/jonah/.cache/starship>, 0x7f16bc001be0 /* 0 entries */, 32768) = 0 <0.000046>
+59282<starship> 17:22:41 close(3</home/jonah/.cache/starship>) = 0 <0.000048>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000046>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000028>
+59282<starship> 17:22:41 sched_yield()  = 0 <0.000039>
+59282<starship> 17:22:41 +++ exited with 0 +++

@@ -1,0 +1,429 @@
+59289<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000043>
+59289<starship> 17:22:41 set_robust_list(0x7efe3d0919a0, 24) = 0 <0.000034>
+59289<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000029>
+59289<starship> 17:22:41 gettid()       = 59289<starship> <0.000032>
+59289<starship> 17:22:41 mmap(0x7efe2c000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7efe2c000000 <0.000029>
+59289<starship> 17:22:41 mprotect(0x7efe2c000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000031>
+59289<starship> 17:22:41 sched_getaffinity(59289<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000013>
+59289<starship> 17:22:41 gettid()       = 59289<starship> <0.000027>
+59289<starship> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000029>
+59289<starship> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7efe3cc8a000 <0.000062>
+59289<starship> 17:22:41 mprotect(0x7efe3cc8a000, 4096, PROT_NONE) = 0 <0.000031>
+59289<starship> 17:22:41 sigaltstack({ss_sp=0x7efe3cc8b000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000039>
+59289<starship> 17:22:41 futex(0x55bfa2be8df0, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000057>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000056>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000039>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000045>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000055>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000051>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000050>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000040>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000032>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000036>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000036>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000029>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000026>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000030>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000062>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000028>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000038>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000068>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000039>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000027>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000031>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000026>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000030>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000055>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000053>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000033>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000041>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000033>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000056>
+59289<starship> 17:22:41 futex(0x55bfa2be9108, FUTEX_WAIT_BITSET_PRIVATE, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0 <0.003269>
+59289<starship> 17:22:41 futex(0x55bfa2be9100, FUTEX_WAIT_BITSET_PRIVATE, 2, NULL, FUTEX_BITSET_MATCH_ANY) = -1 EAGAIN (Resource temporarily unavailable) <0.000020>
+59289<starship> 17:22:41 futex(0x55bfa2be9100, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000018>
+59289<starship> 17:22:41 futex(0x55bfa2be9188, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000034>
+59289<starship> 17:22:41 futex(0x55bfa2be9180, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000022>
+59289<starship> 17:22:41 futex(0x55bfa2be9200, FUTEX_WAIT_BITSET_PRIVATE, 2, NULL, FUTEX_BITSET_MATCH_ANY) = -1 EAGAIN (Resource temporarily unavailable) <0.000042>
+59289<starship> 17:22:41 futex(0x55bfa2be9200, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000046>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=289890285}) = 0 <0.000057>
+59289<starship> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/jonah> <0.000067>
+59289<starship> 17:22:41 fstat(3</home/jonah>, {st_mode=S_IFDIR|0710, st_size=4096, ...}) = 0 <0.000061>
+59289<starship> 17:22:41 close(3</home/jonah>) = 0 <0.000054>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=290385533}) = 0 <0.000079>
+59289<starship> 17:22:41 mmap(NULL, 2101248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7efe3c67e000 <0.000067>
+59289<starship> 17:22:41 madvise(0x7efe3c67e000, 4096, MADV_GUARD_INSTALL) = 0 <0.000069>
+59289<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000073>
+59289<starship> 17:22:41 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0x7efe3c87ece8, parent_tid=0x7efe3c87e990, exit_signal=0, stack=0x7efe3c67e000, stack_size=0x1ffd40, tls=0x7efe3c87e6c0} => {parent_tid=[59293<starship>]}, 88) = 59293<starship> <0.000174>
+59289<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000075>
+59289<starship> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000105>
+59289<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000025>
+59289<starship> 17:22:41 getrandom("\x64\xf8\xe3\x62\x5e\x59\xaf\xd7\x82\x7e\xba\xe1\xc7\x7c\x62\xc7\x7f\x69\x5a\x69\x02\xa1\x8e\x7f\x28\x62\xc3\xb6\xd4\xa0\x39\x46", 32, 0) = 32 <0.000029>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=291709870}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=291752054}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=291784950}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=291838798}) = 0 <0.000007>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=291872671}) = 0 <0.000032>
+59289<starship> 17:22:41 futex(0x55bfa2be7f58, FUTEX_WAIT_BITSET_PRIVATE, 4294967295, {tv_sec=17007, tv_nsec=320461590}, FUTEX_BITSET_MATCH_ANY) = 0 <0.000143>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.local", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=43, ...}) = 0 <0.000026>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292182069}) = 0 <0.000015>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292233193}) = 0 <0.000021>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Desktop", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=24, ...}) = 0 <0.000031>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292377765}) = 0 <0.000009>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292414921}) = 0 <0.000020>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Downloads", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000009>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292510674}) = 0 <0.000009>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292549436}) = 0 <0.000008>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Templates", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000008>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292626332}) = 0 <0.000014>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292672497}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Public", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000009>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292758402}) = 0 <0.000007>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292796676}) = 0 <0.000026>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Documents", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000020>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292905838}) = 0 <0.000019>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=292945508}) = 0 <0.000019>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Music", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293042798}) = 0 <0.000016>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293093014}) = 0 <0.000023>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Pictures", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=300, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293181783}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293219916}) = 0 <0.000018>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Videos", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000016>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293310920}) = 0 <0.000020>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293352126}) = 0 <0.000019>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.config", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=8192, ...}) = 0 <0.000019>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293457657}) = 0 <0.000008>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293493765}) = 0 <0.000020>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.cache", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293588051}) = 0 <0.000008>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293626045}) = 0 <0.000008>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.mozilla", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=39, ...}) = 0 <0.000007>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293701335}) = 0 <0.000024>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293758116}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/persona.zip", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=777366, ...}) = 0 <0.000009>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293840948}) = 0 <0.000028>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293887882}) = 0 <0.000022>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.steam", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=197, ...}) = 0 <0.000020>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=293991387}) = 0 <0.000031>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294050473}) = 0 <0.000017>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.mongodb", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=21, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294130023}) = 0 <0.000017>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294173883}) = 0 <0.000017>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.zoom", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=94, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294268798}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294308887}) = 0 <0.000017>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.nv", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=26, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294386481}) = 0 <0.000016>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294437675}) = 0 <0.000020>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.xsession-errors.old", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=26, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294524069}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294557872}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.cargo", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=146, ...}) = 0 <0.000014>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294633092}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294673041}) = 0 <0.000018>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.gphoto", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294753988}) = 0 <0.000016>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294797499}) = 0 <0.000017>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.git-credentials", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=109, ...}) = 0 <0.000019>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294891716}) = 0 <0.000018>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=294933970}) = 0 <0.000017>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.java", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0750, stx_size=19, ...}) = 0 <0.000017>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295024135}) = 0 <0.000017>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295061710}) = 0 <0.000016>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.ghidra", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0750, stx_size=32, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295131691}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295162212}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.pki", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=19, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295240854}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295274308}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.imwheelrc", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=345, ...}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295346315}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295380188}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.dmrc", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=25, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295457503}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295492703}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bash_profile", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=57, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295573370}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295609548}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.icons", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295687631}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295723250}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.vscode-oss", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=41, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295801473}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295837232}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.gnupg", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=173, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295916013}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=295951982}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.gitconfig", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=100, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296039982}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296077278}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Code", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296155849}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296190072}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.pulse-cookie", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=256, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296268783}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296307406}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.python_history", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=23187, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296386047}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296421806}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bash_history", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=6679, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296502194}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296537883}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bash_logout", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=21, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296614569}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296651446}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.lesshst", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=748, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296726665}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296761167}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.xsession-errors", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=26, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296837364}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296871237}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.themes", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296947155}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=296981028}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bash_aliases", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=127, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297070845}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297104648}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Projects", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297178960}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297213322}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.fonts.conf", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=122, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297292802}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297328700}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.minecraft", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297406783}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297443031}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.vimrc", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=107, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297518041}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297553520}) = 0 <0.000013>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.ssh", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=116, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297628600}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297662473}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.magefile", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=54, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297737413}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297772753}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.links", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=64, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297846716}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297882055}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/KATHLEEN NORMAND.pdf", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=105554, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297956786}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=297992615}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.ansible", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=27, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298081872}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298116165}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.xinitrc", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0744, stx_size=9, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298192152}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298225956}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Code.tar.gz", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=96506852, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298302572}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298336864}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bash_history-64503.tmp", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=0, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298418998}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298452801}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/aide.db", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=6211758, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298529069}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298563431}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.wine", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=117, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298639907}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298675177}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.vmware", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=64, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298751374}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298786225}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.vim", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=55, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298859070}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298893642}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.wget-hsts", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=255, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=298967534}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299011395}) = 0 <0.000030>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/VirtualMachines", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299101421}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299136481}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/testpasswd", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=44, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299211840}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299246691}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/cat.sh", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=1704, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299323378}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299357670}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.gtkrc-2.0", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=693, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299433448}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299469277}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.msf4", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=192, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299547849}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299581652}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/vmware", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=20, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299654497}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299689138}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/VirtualBox VMs", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=6, ...}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299762612}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299797882}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/test.sh", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0744, stx_size=259, ...}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299871215}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299906485}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/RHCSA_jffitzg.pdf", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=3116208, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=299981635}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300025496}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.vim_runtime", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=4096, ...}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300100296}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300135636}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.viminfo", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=40373, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300210227}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300245008}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.bashrc", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=2825, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300324558}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300358920}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/go", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=17, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300431485}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300466057}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.sh_history", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=116, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300542813}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300577594}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.thunderbird", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=102, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300651696}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300686966}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.waterfox", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0700, stx_size=131, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300761487}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300798084}) = 0 <0.000013>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.var", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=17, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300874002}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300910738}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.ollama", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=92, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=300986098}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301028492}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.gtkrc-2.0-1717636928~", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=303, ...}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301102524}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301137794}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/temp.txt", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=539, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301213432}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301248493}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.steampath", AT_STATX_SYNC_AS_STAT, STATX_ALL, 0x7efe3d08eb70) = -1 ENOENT (No such file or directory) <0.000017>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301325807}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301360169}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.steampid", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=6, ...}) = 0 <0.000013>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301436367}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301471078}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/jonah_final.tar.gz", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=33740566906, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301545948}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301583663}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/alacritty.tar.gz", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=47460783, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301659371}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301694152}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/test.yml", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=603, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301766997}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301800172}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/data.csv", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=1400, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301875601}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301910382}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/Files.tar.gz", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=2281896483, ...}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=301984693}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302030440}) = 0 <0.000012>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.dotnet", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=135, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302106497}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302140371}) = 0 <0.000010>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.influxdb3", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFDIR|0755, stx_size=18, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302222434}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302257704}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/.sqlite_history", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0600, stx_size=245, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302332645}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302367845}) = 0 <0.000011>
+59289<starship> 17:22:41 statx(AT_FDCWD</home/jonah>, "/home/jonah/test.txt", AT_STATX_SYNC_AS_STAT, STATX_ALL, {stx_mask=STATX_ALL|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0644, stx_size=1750, ...}) = 0 <0.000012>
+59289<starship> 17:22:41 close(5</home/jonah>) = 0 <0.000012>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302483852}) = 0 <0.000010>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302519052}) = 0 <0.000011>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302552436}) = 0 <0.000010>
+59289<starship> 17:22:41 futex(0x7ffd2fa32208, FUTEX_WAKE_PRIVATE, 2147483647) = 7 <0.000052>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302709720}) = 0 <0.000042>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302822025}) = 0 <0.000055>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=302964921}) = 0 <0.000065>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303103836}) = 0 <0.000050>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303223056}) = 0 <0.000049>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303339761}) = 0 <0.000046>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303471692}) = 0 <0.000046>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303601877}) = 0 <0.000047>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303727662}) = 0 <0.000051>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303849745}) = 0 <0.000048>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=303980977}) = 0 <0.000066>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304121988}) = 0 <0.000049>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304243791}) = 0 <0.000039>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304351487}) = 0 <0.000056>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304479856}) = 0 <0.000060>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304608155}) = 0 <0.000059>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304736315}) = 0 <0.000050>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=304894087}) = 0 <0.000068>
+59289<starship> 17:22:41 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17007, tv_nsec=305048367}) = 0 <0.000058>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000058>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000057>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000055>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000048>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000057>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000094>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000033>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000062>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000058>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000052>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000061>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000053>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000066>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000091>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000075>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000111>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000089>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000068>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000081>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000088>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000075>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000064>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000096>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000085>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000117>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000087>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000093>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000099>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000105>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000082>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000068>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000115>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000083>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000080>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000074>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000068>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000057>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000067>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000054>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000046>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000045>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000037>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000034>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000036>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000046>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000029>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000047>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000046>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000030>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000025>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000031>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000029>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000026>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000020>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000047>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000022>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000024>
+59289<starship> 17:22:41 futex(0x55bfa2be9108, FUTEX_WAIT_BITSET_PRIVATE, 1, NULL, FUTEX_BITSET_MATCH_ANY) = 0 <0.023860>
+59289<starship> 17:22:41 futex(0x55bfa2be9100, FUTEX_WAIT_BITSET_PRIVATE, 2, NULL, FUTEX_BITSET_MATCH_ANY) = -1 EAGAIN (Resource temporarily unavailable) <0.000029>
+59289<starship> 17:22:41 futex(0x55bfa2be9100, FUTEX_WAKE_PRIVATE, 1) = 0 <0.000032>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000029>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000038>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000043>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000038>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000035>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000038>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000043>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000041>
+59289<starship> 17:22:41 sched_yield()  = 0 <0.000052>
+59289<starship> 17:22:41 sched_yield()  = ?
+59289<starship> 17:22:41 +++ exited with 0 +++

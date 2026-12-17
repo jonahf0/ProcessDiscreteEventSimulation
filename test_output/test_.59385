@@ -1,0 +1,218 @@
+59385<starship> 17:22:44 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000033>
+59385<starship> 17:22:44 set_robust_list(0x7f832f9fc9a0, 24) = 0 <0.000029>
+59385<starship> 17:22:44 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000035>
+59385<starship> 17:22:44 gettid()       = 59385<starship> <0.000031>
+59385<starship> 17:22:44 mmap(0x7f8318000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f8318000000 <0.000027>
+59385<starship> 17:22:44 mprotect(0x7f8318000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000026>
+59385<starship> 17:22:44 sched_getaffinity(59385<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000027>
+59385<starship> 17:22:44 gettid()       = 59385<starship> <0.000023>
+59385<starship> 17:22:44 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000028>
+59385<starship> 17:22:44 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7f8334a2d000 <0.000024>
+59385<starship> 17:22:44 mprotect(0x7f8334a2d000, 4096, PROT_NONE) = 0 <0.000068>
+59385<starship> 17:22:44 sigaltstack({ss_sp=0x7f8334a2e000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000028>
+59385<starship> 17:22:44 futex(0x55b8a1cece50, FUTEX_WAKE_PRIVATE, 2147483647) = 0 <0.000030>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000042>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000051>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000036>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000020>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000018>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000018>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000023>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000023>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000012>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000016>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000012>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000020>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000031>
+59385<starship> 17:22:44 futex(0x55b8a1cecf08, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000020>
+59385<starship> 17:22:44 futex(0x55b8a1cecf88, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000033>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/home/jonah/.cache/starship", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3</home/jonah/.cache/starship> <0.000037>
+59385<starship> 17:22:44 fstat(3</home/jonah/.cache/starship>, {st_mode=S_IFDIR|0755, st_size=6, ...}) = 0 <0.000032>
+59385<starship> 17:22:44 getdents64(3</home/jonah/.cache/starship>, 0x7f8318001be0 /* 2 entries */, 32768) = 48 <0.000028>
+59385<starship> 17:22:44 getdents64(3</home/jonah/.cache/starship>, 0x7f8318001be0 /* 0 entries */, 32768) = 0 <0.000034>
+59385<starship> 17:22:44 close(3</home/jonah/.cache/starship>) = 0 <0.000028>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000022>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000030>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000028>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000020>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000027>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000020>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000028>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000022>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000027>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000025>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000025>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000021>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000023>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000023>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000024>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000012>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000015>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000007>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000023>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000013>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000013>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000008>
+59385<starship> 17:22:44 futex(0x55b8a1ced208, FUTEX_WAIT_BITSET_PRIVATE, 0, NULL, FUTEX_BITSET_MATCH_ANY) = 0 <0.001173>
+59385<starship> 17:22:44 futex(0x55b8a1ced288, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000041>
+59385<starship> 17:22:44 futex(0x55b8a1ced280, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000037>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=627817889}) = 0 <0.000048>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 4</sys/class/power_supply> <0.000051>
+59385<starship> 17:22:44 fstat(4</sys/class/power_supply>, {st_mode=S_IFDIR|0755, st_size=0, ...}) = 0 <0.000044>
+59385<starship> 17:22:44 getdents64(4</sys/class/power_supply>, 0x7f8318001be0 /* 4 entries */, 32768) = 96 <0.000026>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/AC0/type", O_RDONLY|O_CLOEXEC) = 3</sys/devices/pci0000:00/0000:00:14.3/PNP0C09:00/ACPI0003:00/power_supply/AC0/type> <0.000022>
+59385<starship> 17:22:44 statx(3</sys/devices/pci0000:00/0000:00:14.3/PNP0C09:00/ACPI0003:00/power_supply/AC0/type>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000024>
+59385<starship> 17:22:44 read(3</sys/devices/pci0000:00/0000:00:14.3/PNP0C09:00/ACPI0003:00/power_supply/AC0/type>, "Mains\n", 4096) = 6 <0.000041>
+59385<starship> 17:22:44 read(3</sys/devices/pci0000:00/0000:00:14.3/PNP0C09:00/ACPI0003:00/power_supply/AC0/type>, "", 4090) = 0 <0.000020>
+59385<starship> 17:22:44 close(3</sys/devices/pci0000:00/0000:00:14.3/PNP0C09:00/ACPI0003:00/power_supply/AC0/type>) = 0 <0.000069>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/type", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/type> <0.000043>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/type>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000028>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/type>, "Battery\n", 4096) = 8 <0.000060>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/type>, "", 4088) = 0 <0.000044>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/type>) = 0 <0.000035>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/scope", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000023>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/manufacturer", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/manufacturer> <0.000028>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/manufacturer>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000028>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/manufacturer>, "ASUSTeK\n", 4096) = 8 <0.000900>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/manufacturer>, "", 4088) = 0 <0.000035>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/manufacturer>) = 0 <0.000019>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/model_name", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/model_name> <0.000020>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/model_name>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/model_name>, "ASUS Battery\n", 4096) = 13 <0.000016>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/model_name>, "", 4083) = 0 <0.000011>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/model_name>) = 0 <0.000012>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/serial_number", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/serial_number> <0.000015>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/serial_number>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/serial_number>, " \n", 4096) = 2 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/serial_number>, "", 4094) = 0 <0.000016>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/serial_number>) = 0 <0.000012>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/technology", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/technology> <0.000019>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/technology>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000016>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/technology>, "Li-ion\n", 4096) = 7 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/technology>, "", 4089) = 0 <0.000012>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/technology>) = 0 <0.000016>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/capacity", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/capacity> <0.000013>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/capacity>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/capacity>, "100\n", 4096) = 4 <0.000016>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/capacity>, "", 4092) = 0 <0.000012>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/capacity>) = 0 <0.000012>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/energy_full", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full> <0.000014>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000011>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full>, "50918000\n", 4096) = 9 <0.000010>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full>, "", 4087) = 0 <0.000015>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full>) = 0 <0.000012>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/energy_full_design", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full_design> <0.000011>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full_design>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000015>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full_design>, "75998000\n", 4096) = 9 <0.000015>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full_design>, "", 4087) = 0 <0.000012>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_full_design>) = 0 <0.000016>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/energy_now", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_now> <0.000012>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_now>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000011>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_now>, "50918000\n", 4096) = 9 <0.000016>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_now>, "", 4087) = 0 <0.000011>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/energy_now>) = 0 <0.000012>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/power_now", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/power_now> <0.000016>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/power_now>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/power_now>, "0\n", 4096) = 2 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/power_now>, "", 4094) = 0 <0.000014>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/power_now>) = 0 <0.000014>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/current_now", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000018>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/voltage_now", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/voltage_now> <0.000016>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/voltage_now>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000010>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/voltage_now>, "15833000\n", 4096) = 9 <0.000009>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/voltage_now>, "", 4087) = 0 <0.000009>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/voltage_now>) = 0 <0.000014>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/status", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/status> <0.000011>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/status>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000011>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/status>, "Not charging\n", 4096) = 13 <0.000157>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/status>, "", 4083) = 0 <0.000009>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/status>) = 0 <0.000009>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/temp", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000013>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/sys/class/power_supply/BAT0/cycle_count", O_RDONLY|O_CLOEXEC) = 3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/cycle_count> <0.000012>
+59385<starship> 17:22:44 statx(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/cycle_count>, "", AT_STATX_SYNC_AS_STAT|AT_EMPTY_PATH, STATX_ALL, {stx_mask=STATX_BASIC_STATS|STATX_MNT_ID, stx_attributes=0, stx_mode=S_IFREG|0444, stx_size=4096, ...}) = 0 <0.000012>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/cycle_count>, "0\n", 4096) = 2 <0.000016>
+59385<starship> 17:22:44 read(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/cycle_count>, "", 4094) = 0 <0.000011>
+59385<starship> 17:22:44 close(3</sys/devices/LNXSYSTM:00/LNXSYBUS:00/PNP0A08:00/device:2f/PNP0C09:00/PNP0C0A:00/power_supply/BAT0/cycle_count>) = 0 <0.000011>
+59385<starship> 17:22:44 getdents64(4</sys/class/power_supply>, 0x7f8318001be0 /* 0 entries */, 32768) = 0 <0.000015>
+59385<starship> 17:22:44 close(4</sys/class/power_supply>) = 0 <0.000012>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=632982539}) = 0 <0.000009>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=633035898}) = 0 <0.000009>
+59385<starship> 17:22:44 sched_getaffinity(59385<starship>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000011>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=633133606}) = 0 <0.000012>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=633165454}) = 0 <0.000016>
+59385<starship> 17:22:44 futex(0x7ffc68b7b088, FUTEX_WAIT_BITSET_PRIVATE, 5, NULL, FUTEX_BITSET_MATCH_ANY) = 0 <0.006941>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640234127}) = 0 <0.000050>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640370667}) = 0 <0.000050>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640490935}) = 0 <0.000051>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640613856}) = 0 <0.000049>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640744879}) = 0 <0.000046>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=640863819}) = 0 <0.000062>
+59385<starship> 17:22:44 geteuid()      = 1000 <0.000074>
+59385<starship> 17:22:44 newfstatat(AT_FDCWD</home/jonah>, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=359, ...}, 0) = 0 <0.000056>
+59385<starship> 17:22:44 newfstatat(AT_FDCWD</home/jonah>, "/", {st_mode=S_IFDIR|0555, st_size=211, ...}, 0) = 0 <0.000049>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 9</etc/nsswitch.conf> <0.000053>
+59385<starship> 17:22:44 fstat(9</etc/nsswitch.conf>, {st_mode=S_IFREG|0644, st_size=359, ...}) = 0 <0.000050>
+59385<starship> 17:22:44 read(9</etc/nsswitch.conf>, "# Name Service Switch configurat"..., 4096) = 359 <0.000042>
+59385<starship> 17:22:44 read(9</etc/nsswitch.conf>, "", 4096) = 0 <0.000046>
+59385<starship> 17:22:44 fstat(9</etc/nsswitch.conf>, {st_mode=S_IFREG|0644, st_size=359, ...}) = 0 <0.000049>
+59385<starship> 17:22:44 close(9</etc/nsswitch.conf>) = 0 <0.000052>
+59385<starship> 17:22:44 openat(AT_FDCWD</home/jonah>, "/etc/passwd", O_RDONLY|O_CLOEXEC) = 9</etc/passwd> <0.000052>
+59385<starship> 17:22:44 fstat(9</etc/passwd>, {st_mode=S_IFREG|0644, st_size=2922, ...}) = 0 <0.000088>
+59385<starship> 17:22:44 lseek(9</etc/passwd>, 0, SEEK_SET) = 0 <0.000062>
+59385<starship> 17:22:44 read(9</etc/passwd>, "root:x:0:0::/root:/usr/bin/bash\n"..., 4096) = 2922 <0.000052>
+59385<starship> 17:22:44 lseek(9</etc/passwd>, 884, SEEK_SET) = 884 <0.000057>
+59385<starship> 17:22:44 close(9</etc/passwd>) = 0 <0.000061>
+59385<starship> 17:22:44 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000057>
+59385<starship> 17:22:44 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000051>
+59385<starship> 17:22:44 getrandom("\x3f\x21\x0f\xab\x5b\x32\x72\xe1\xe9\x13\xce\x94\x7b\xaf\xcc\x44\xcc\x65\xee\xaa\x49\xce\x53\x53\x0d\x46\xbf\x95\xda\x08\x72\x13", 32, 0) = 32 <0.000048>
+59385<starship> 17:22:44 geteuid()      = 1000 <0.000047>
+59385<starship> 17:22:44 clock_gettime(CLOCK_MONOTONIC, {tv_sec=17009, tv_nsec=643566342}) = 0 <0.000070>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000059>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000061>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000084>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000061>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000059>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000058>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000057>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000079>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000081>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000093>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000091>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000079>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000081>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000074>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000147>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000091>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000094>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000090>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000120>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000104>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000097>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000087>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000095>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000085>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000092>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000084>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000075>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000096>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000092>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000105>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000085>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000102>
+59385<starship> 17:22:44 sched_yield()  = 0 <0.000042>
+59385<starship> 17:22:44 futex(0x55b8a1ced208, FUTEX_WAIT_BITSET_PRIVATE, 1, NULL, FUTEX_BITSET_MATCH_ANY) = ?
+59385<starship> 17:22:44 +++ exited with 0 +++

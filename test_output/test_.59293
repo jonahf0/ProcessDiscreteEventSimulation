@@ -1,0 +1,24 @@
+59293<starship> 17:22:41 rseq({cpu_id_start=0, cpu_id=RSEQ_CPU_ID_UNINITIALIZED, rseq_cs=NULL, flags=0, node_id=0, mm_cid=0, slice_ctrl={request=0, granted=0, __reserved=0}, __reserved=0}, 33, 0, 0x53053053) = 0 <0.000053>
+59293<starship> 17:22:41 set_robust_list(0x7efe3c87e9a0, 24) = 0 <0.000036>
+59293<starship> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000030>
+59293<starship> 17:22:41 gettid()       = 59293<starship> <0.000042>
+59293<starship> 17:22:41 prctl(PR_SET_NAME, "from_path_with_"...) = 0 <0.000037>
+59293<from_path_with_> 17:22:41 mmap(0x7efe1c000000, 67108864, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7efe1c000000 <0.000023>
+59293<from_path_with_> 17:22:41 mprotect(0x7efe1c000000, 135168, PROT_READ|PROT_WRITE) = 0 <0.000014>
+59293<from_path_with_> 17:22:41 sched_getaffinity(59293<from_path_with_>, 32, [0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15]) = 8 <0.000012>
+59293<from_path_with_> 17:22:41 gettid() = 59293<from_path_with_> <0.000010>
+59293<from_path_with_> 17:22:41 sigaltstack(NULL, {ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=0}) = 0 <0.000010>
+59293<from_path_with_> 17:22:41 mmap(NULL, 12288, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0x7efe3c67b000 <0.000017>
+59293<from_path_with_> 17:22:41 mprotect(0x7efe3c67b000, 4096, PROT_NONE) = 0 <0.000010>
+59293<from_path_with_> 17:22:41 sigaltstack({ss_sp=0x7efe3c67c000, ss_flags=0, ss_size=8192}, NULL) = 0 <0.000011>
+59293<from_path_with_> 17:22:41 openat(AT_FDCWD</home/jonah>, "/home/jonah", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 5</home/jonah> <0.000015>
+59293<from_path_with_> 17:22:41 fstat(5</home/jonah>, {st_mode=S_IFDIR|0710, st_size=4096, ...}) = 0 <0.000013>
+59293<from_path_with_> 17:22:41 getdents64(5</home/jonah>, 0x7efe1c000cb0 /* 90 entries */, 32768) = 2960 <0.000035>
+59293<from_path_with_> 17:22:41 futex(0x55bfa2be7f58, FUTEX_WAKE_PRIVATE, 1) = 1 <0.000013>
+59293<from_path_with_> 17:22:41 getdents64(5</home/jonah>, 0x7efe1c000cb0 /* 0 entries */, 32768) = 0 <0.000014>
+59293<from_path_with_> 17:22:41 sigaltstack({ss_sp=NULL, ss_flags=SS_DISABLE, ss_size=8192}, NULL) = 0 <0.000010>
+59293<from_path_with_> 17:22:41 munmap(0x7efe3c67b000, 12288) = 0 <0.000018>
+59293<from_path_with_> 17:22:41 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0 <0.000011>
+59293<from_path_with_> 17:22:41 madvise(0x7efe3c67e000, 2076672, MADV_DONTNEED) = 0 <0.000009>
+59293<from_path_with_> 17:22:41 exit(0) = ?
+59293<from_path_with_> 17:22:41 +++ exited with 0 +++

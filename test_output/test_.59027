@@ -1,0 +1,65 @@
+59027<sshd> 17:22:31 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}], 2, NULL, [], 8) = 1 ([{fd=6, revents=POLLIN}]) <6.542957>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000022>
+59027<sshd> 17:22:38 accept(6<TCP:[0.0.0.0:22]>, {sa_family=AF_INET, sin_port=htons(48612), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 8<TCP:[127.0.0.1:22->127.0.0.1:48612]> <0.000032>
+59027<sshd> 17:22:38 fcntl(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000031>
+59027<sshd> 17:22:38 socketpair(AF_UNIX, SOCK_STREAM, 0, [9<UNIX-STREAM:[253434->253435]>, 10<UNIX-STREAM:[253435->253434]>]) = 0 <0.000024>
+59027<sshd> 17:22:38 getpeername(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(48612), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000019>
+59027<sshd> 17:22:38 clock_gettime(CLOCK_BOOTTIME, {tv_sec=72452, tv_nsec=599319524}) = 0 <0.000016>
+59027<sshd> 17:22:38 fcntl(9<UNIX-STREAM:[253434->253435]>, F_GETFL) = 0x2 (flags O_RDWR) <0.000015>
+59027<sshd> 17:22:38 fcntl(9<UNIX-STREAM:[253434->253435]>, F_SETFL, O_RDWR|O_NONBLOCK) = 0 <0.000015>
+59027<sshd> 17:22:38 getpeername(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(48612), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000016>
+59027<sshd> 17:22:38 getsockname(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(22), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000014>
+59027<sshd> 17:22:38 getpeername(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(48612), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000016>
+59027<sshd> 17:22:38 getsockname(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(22), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000016>
+59027<sshd> 17:22:38 getpeername(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>, {sa_family=AF_INET, sin_port=htons(48612), sin_addr=inet_addr("127.0.0.1")}, [128 => 16]) = 0 <0.000016>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0 <0.000016>
+59027<sshd> 17:22:38 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f0c069e2e50) = 59212<sshd> <0.000274>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000071>
+59027<sshd> 17:22:38 close(10<UNIX-STREAM:[253435->253434]>) = 0 <0.000035>
+59027<sshd> 17:22:38 close(8<TCP:[127.0.0.1:22->127.0.0.1:48612]>) = 0 <0.000017>
+59027<sshd> 17:22:38 getrandom("\xb2\x00\x50\x80\x7c\x2e\x55\xe2\x73\xca\xce\x98\x5a\xc7\xff\x10\xad\xc1\x98\x5b\x80\xb1\xec\x69\xb6\x06\xd3\xce\x22\x21\xd2\xee", 32, 0) = 32 <0.000039>
+59027<sshd> 17:22:38 getrandom("\x7c\x82\x38\x81\xde\x9b\x47\xb6\x82\xe6\x61\xb3\x3c\x75\xbc\x0a\xa4\xa4\xa2\x13\x29\xfd\x82\x92\x7e\x61\x25\xa9\x11\x2d\x12\xc3", 32, 0) = 32 <0.000021>
+59027<sshd> 17:22:38 getrandom("\xa5\x1d\x7f\x98\x19\xa8\x6b\x81\xb4\x1d\x94\x69\x1d\xc5\xa9\xc5\x88\xca\x08\x74\xf0\x7a\x88\xc6\xf1\xf5\x01\x82\x1a\xb6\x80\xb9", 32, 0) = 32 <0.000016>
+59027<sshd> 17:22:38 getpid()           = 59027<sshd> <0.000015>
+59027<sshd> 17:22:38 getpid()           = 59027<sshd> <0.000046>
+59027<sshd> 17:22:38 getpid()           = 59027<sshd> <0.000016>
+59027<sshd> 17:22:38 getpid()           = 59027<sshd> <0.000066>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000022>
+59027<sshd> 17:22:38 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}, {fd=9<UNIX-STREAM:[253434->253435]>, events=POLLIN|POLLOUT}], 3, NULL, [], 8) = 1 ([{fd=9, revents=POLLOUT}]) <0.000021>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000021>
+59027<sshd> 17:22:38 write(9<UNIX-STREAM:[253434->253435]>, "\0\0\17a\0\0\0\rj# Include drop-in confi"..., 3941) = 3941 <0.000016>
+59027<sshd> 17:22:38 brk(0x55a1a3b3c000) = 0x55a1a3b3c000 <0.000025>
+59027<sshd> 17:22:38 munmap(0x7f0c069dc000, 16384) = 0 <0.000040>
+59027<sshd> 17:22:38 mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0c069dc000 <0.000030>
+59027<sshd> 17:22:38 madvise(0x7f0c069dc000, 16384, MADV_DONTDUMP) = 0 <0.000019>
+59027<sshd> 17:22:38 munmap(0x7f0c069d8000, 16384) = 0 <0.000055>
+59027<sshd> 17:22:38 mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0c069d8000 <0.000035>
+59027<sshd> 17:22:38 madvise(0x7f0c069d8000, 16384, MADV_DONTDUMP) = 0 <0.000030>
+59027<sshd> 17:22:38 munmap(0x7f0c069d4000, 16384) = 0 <0.000031>
+59027<sshd> 17:22:38 mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0c069d4000 <0.000040>
+59027<sshd> 17:22:38 madvise(0x7f0c069d4000, 16384, MADV_DONTDUMP) = 0 <0.000023>
+59027<sshd> 17:22:38 munmap(0x7f0c069d0000, 16384) = 0 <0.000032>
+59027<sshd> 17:22:38 mmap(NULL, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0x7f0c069d0000 <0.000025>
+59027<sshd> 17:22:38 madvise(0x7f0c069d0000, 16384, MADV_DONTDUMP) = 0 <0.000020>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000028>
+59027<sshd> 17:22:38 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}, {fd=9<UNIX-STREAM:[253434->253435]>, events=POLLIN|POLLOUT}], 3, NULL, [], 8) = 1 ([{fd=9, revents=POLLOUT}]) <0.000029>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000027>
+59027<sshd> 17:22:38 write(9<UNIX-STREAM:[253434->253435]>, "\0\0\23\316\0\0\0\23\311\0\0\5i\0\0\0\7ssh-rsa\0\0\1\201\0\312\351\323"..., 5074) = 5074 <0.000024>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000026>
+59027<sshd> 17:22:38 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}, {fd=9<UNIX-STREAM:[253434->253435]>, events=POLLIN}], 3, NULL, [], 8) = 1 ([{fd=9, revents=POLLIN}]) <0.015117>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59027<sshd> 17:22:38 read(9<UNIX-STREAM:[253434->253435]>, "\0", 1) = 1 <0.000026>
+59027<sshd> 17:22:38 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000008>
+59027<sshd> 17:22:38 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}, {fd=9<UNIX-STREAM:[253434->253435]>, events=POLLIN}], 3, NULL, [], 8) = 1 ([{fd=9, revents=POLLIN}]) <3.209681>
+59027<sshd> 17:22:41 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000011>
+59027<sshd> 17:22:41 read(9<UNIX-STREAM:[253434->253435]>, "\1", 1) = 1 <0.000012>
+59027<sshd> 17:22:41 close(9<UNIX-STREAM:[253434->253435]>) = 0 <0.000016>
+59027<sshd> 17:22:41 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000014>
+59027<sshd> 17:22:41 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}], 2, NULL, [], 8) = ? ERESTARTNOHAND (To be restarted if no handler) <3.580080>
+59027<sshd> 17:22:44 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=59212<sshd-session>, si_uid=0, si_status=255, si_utime=0, si_stime=2 /* 0.02 s */} ---
+59027<sshd> 17:22:44 rt_sigreturn({mask=[HUP QUIT TERM CHLD]}) = -1 EINTR (Interrupted system call) <0.000018>
+59027<sshd> 17:22:44 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000013>
+59027<sshd> 17:22:44 rt_sigprocmask(SIG_BLOCK, [HUP QUIT TERM CHLD], [], 8) = 0 <0.000014>
+59027<sshd> 17:22:44 wait4(-1, [{WIFEXITED(s) && WEXITSTATUS(s) == 255}], WNOHANG, NULL) = 59212 <0.000072>
+59027<sshd> 17:22:44 wait4(-1, 0x7ffe9c328b4c, WNOHANG, NULL) = -1 ECHILD (No child processes) <0.000011>
+59027<sshd> 17:22:44 ppoll([{fd=6<TCP:[0.0.0.0:22]>, events=POLLIN}, {fd=7<TCPv6:[[::]:22]>, events=POLLIN}], 2, NULL, [], 8 <detached ...>

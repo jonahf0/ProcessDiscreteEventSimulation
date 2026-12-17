@@ -1,0 +1,42 @@
+59319<bash> 17:22:42 set_robust_list(0x7fbbda48ce60, 24) = 0 <0.000016>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [INT TERM CHLD], NULL, 8) = 0 <0.000013>
+59319<bash> 17:22:42 getpid()           = 59319<bash> <0.000017>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0 <0.000013>
+59319<bash> 17:22:42 rt_sigaction(SIGTSTP, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59319<bash> 17:22:42 rt_sigaction(SIGTTIN, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000015>
+59319<bash> 17:22:42 rt_sigaction(SIGTTOU, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000014>
+59319<bash> 17:22:42 setpgid(59319<bash>, 59218) = 0 <0.000014>
+59319<bash> 17:22:42 close(5<pipe:[250630]>) = 0 <0.000013>
+59319<bash> 17:22:42 close(6<pipe:[250630]>) = 0 <0.000016>
+59319<bash> 17:22:42 rt_sigaction(SIGINT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000013>
+59319<bash> 17:22:42 rt_sigaction(SIGQUIT, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59319<bash> 17:22:42 rt_sigaction(SIGTERM, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59319<bash> 17:22:42 rt_sigaction(SIGCHLD, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59319<bash> 17:22:42 rt_sigaction(SIGCHLD, {sa_handler=0x55b31e097d70, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER|SA_RESTART, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000010>
+59319<bash> 17:22:42 rt_sigaction(SIGINT, {sa_handler=0x55b31e0c35d0, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=SA_RESTORER, sa_restorer=0x7fbbda23e6f0}, 8) = 0 <0.000011>
+59319<bash> 17:22:42 dup2(4<pipe:[254337]>, 1<pipe:[246654]>) = 1<pipe:[254337]> <0.000012>
+59319<bash> 17:22:42 close(4<pipe:[254337]>) = 0 <0.000011>
+59319<bash> 17:22:42 close(3<pipe:[254337]>) = 0 <0.000011>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59319<bash> 17:22:42 newfstatat(AT_FDCWD</home/jonah>, "/etc/machine-id", {st_mode=S_IFREG|0444, st_size=33, ...}, 0) = 0 <0.000014>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000012>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59319<bash> 17:22:42 openat(AT_FDCWD</home/jonah>, "/etc/machine-id", O_RDONLY) = 3</etc/machine-id> <0.000015>
+59319<bash> 17:22:42 read(3</etc/machine-id>, "b30e609e23984541984822607a5269c2"..., 4096) = 33 <0.000012>
+59319<bash> 17:22:42 read(3</etc/machine-id>, "", 4096) = 0 <0.000012>
+59319<bash> 17:22:42 close(3</etc/machine-id>) = 0 <0.000011>
+59319<bash> 17:22:42 write(1<pipe:[254337]>, ";machineid=b30e609e2398454198482"..., 43) = 43 <0.000014>
+59319<bash> 17:22:42 write(1<pipe:[254337]>, ";user=jonah", 11) = 11 <0.000013>
+59319<bash> 17:22:42 write(1<pipe:[254337]>, ";hostname=arch", 14) = 14 <0.000013>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000015>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59319<bash> 17:22:42 rt_sigprocmask(SIG_BLOCK, NULL, [], 8) = 0 <0.000011>
+59319<bash> 17:22:42 openat(AT_FDCWD</home/jonah>, "/proc/sys/kernel/random/boot_id", O_RDONLY) = 3</proc/sys/kernel/random/boot_id> <0.000017>
+59319<bash> 17:22:42 read(3</proc/sys/kernel/random/boot_id>, "68e3599b-5a11-4559-989d-b472de61"..., 4096) = 37 <0.000014>
+59319<bash> 17:22:42 read(3</proc/sys/kernel/random/boot_id>, "", 4096) = 0 <0.000011>
+59319<bash> 17:22:42 close(3</proc/sys/kernel/random/boot_id>) = 0 <0.000012>
+59319<bash> 17:22:42 write(1<pipe:[254337]>, ";bootid=68e3599b-5a11-4559-989d-"..., 54) = 54 <0.000011>
+59319<bash> 17:22:42 write(1<pipe:[254337]>, ";cwd=/home/jonah/", 17) = 17 <0.000012>
+59319<bash> 17:22:42 exit_group(0)      = ?
+59319<bash> 17:22:42 +++ exited with 0 +++
